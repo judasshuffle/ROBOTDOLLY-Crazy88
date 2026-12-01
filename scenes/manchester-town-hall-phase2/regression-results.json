@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "tests": [
+    {
+      "test": "stable_name_derived_uuid_ids",
+      "status": "PASS"
+    },
+    {
+      "test": "duplicate_id",
+      "status": "PASS",
+      "rejected_by": "unique_ids"
+    },
+    {
+      "test": "missing_curved_tread_proxy",
+      "status": "PASS",
+      "rejected_by": "curved_treads_proportions_support_and_datums"
+    },
+    {
+      "test": "blocked_room_door",
+      "status": "PASS",
+      "rejected_by": "all_rooms_arrivals_and_stairs_connected"
+    },
+    {
+      "test": "missing_model_url",
+      "status": "PASS",
+      "rejected_by": "model_urls_resolve_to_bundled_files"
+    }
+  ]
+}

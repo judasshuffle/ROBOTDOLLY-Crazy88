@@ -1,0 +1,676 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "BUILD.md",
+      "bytes": 12641,
+      "sha256": "d3a5f53f97e67cf0691dfcabdcea923771bba76ff09a9ad62e7bb7706957195b"
+    },
+    {
+      "path": "component-library.json",
+      "bytes": 5045,
+      "sha256": "b3e40d5319f9cca5ea6533c3c544bef4fa1c7e806e65e8fcf54b36113c94064e"
+    },
+    {
+      "path": "component_library.py",
+      "bytes": 12525,
+      "sha256": "beac170a81dec97b8194d4ea2ff0b2d81586d63380a00b10e577a35d6231845c"
+    },
+    {
+      "path": "generate_phase2.py",
+      "bytes": 52298,
+      "sha256": "ee0f01a4b31a3b4980ed6847e16b1a30dbf4b09781dd2074ef9908a990858fee"
+    },
+    {
+      "path": "geometry-validation.json",
+      "bytes": 30796,
+      "sha256": "d5a0c62e1cf8001468f6614cf19a526581ab6c31863dc79b7467c240cb056537"
+    },
+    {
+      "path": "layout.json",
+      "bytes": 2552539,
+      "sha256": "16eae59e91ca9e16956616f5a200a8d76ce67dcb3e59abf0c87e672c5bd128fe"
+    },
+    {
+      "path": "model-manifest.json",
+      "bytes": 69992,
+      "sha256": "7ae746020503b9a7887a8a661f8f9a207ae9ad8fc70443d159762a4f90f11ba3"
+    },
+    {
+      "path": "models/arcade-0.fbx",
+      "bytes": 3781676,
+      "sha256": "2ac1763acc10292f50cae4b2d1eb6c5edc79a34d7724334d7e88a6c36e6f7a64"
+    },
+    {
+      "path": "models/arcade-1.fbx",
+      "bytes": 3754748,
+      "sha256": "5b43037a9aa20bb96c39c018b93767b362148d1c076d03f3b62c84cd5d10a556"
+    },
+    {
+      "path": "models/arcade-2.fbx",
+      "bytes": 3755980,
+      "sha256": "2d4f9b7090999423a601ad6a7043506ba19200da4524256b4c6e1ff4223a7d78"
+    },
+    {
+      "path": "models/attic-ceiling.fbx",
+      "bytes": 87116,
+      "sha256": "11a145f9df2eac79540b71377595198da20c271c5fda57198fb703f6f34c12c8"
+    },
+    {
+      "path": "models/court-paving-cooper.fbx",
+      "bytes": 15708,
+      "sha256": "8845474c8549b1c497a19ddb7314229fe1c7697d177607126453c0fd6102a796"
+    },
+    {
+      "path": "models/court-paving-lloyd.fbx",
+      "bytes": 15692,
+      "sha256": "a36aa62ffe7a182d4b0d03ee221238a9c68a792368ea8fa4e6a84ff393aeae3e"
+    },
+    {
+      "path": "models/court-paving-princess.fbx",
+      "bytes": 15692,
+      "sha256": "7e0bb0f2ebea95542fd046eea858e95d1b97f1fdf39c5ab6b99c2687fb3f6bc5"
+    },
+    {
+      "path": "models/court-walls-0.fbx",
+      "bytes": 75452,
+      "sha256": "a933c4d2bb9627a4a4203e0254d837786b3146b2b1dcaa3b493a1471ae075c03"
+    },
+    {
+      "path": "models/court-walls-1.fbx",
+      "bytes": 73852,
+      "sha256": "c6e496e05f359eb258bcd4d59b98c8dd232999641cd3b8f51ddd14255b6507d7"
+    },
+    {
+      "path": "models/court-walls-2.fbx",
+      "bytes": 73836,
+      "sha256": "8b3f0ae42bf37d143ad67a66a9e93af77d6427c8e561a3dfaa3bd3d6b1f99369"
+    },
+    {
+      "path": "models/court-walls-3.fbx",
+      "bytes": 73836,
+      "sha256": "ebfdcf5f53ada5a031df59c1fc21acd96e7d3446769db5134bf9dbd78afc5948"
+    },
+    {
+      "path": "models/crazy88-reused.fbx",
+      "bytes": 84396,
+      "sha256": "068a6d764581594d02e4ea8613ab194679f60341a3d109c8edf6f3039dcbfa6f"
+    },
+    {
+      "path": "models/doors-0.fbx",
+      "bytes": 977276,
+      "sha256": "709e571010672a691b34c8e216c31db808c47df9fc3edfd60d4524d89d3f63c5"
+    },
+    {
+      "path": "models/doors-1.fbx",
+      "bytes": 971084,
+      "sha256": "e3d1d8170357239a3599b4b20d075535874e4867958f92bdd01cbd3921f07efe"
+    },
+    {
+      "path": "models/doors-2.fbx",
+      "bytes": 911484,
+      "sha256": "77ebae729347c34b3341fbcf395e5d1d13b292538427f00f3c78a03f7391c8af"
+    },
+    {
+      "path": "models/doors-3.fbx",
+      "bytes": 908220,
+      "sha256": "251427f33c481973388f5f1e959a84ef2e01d36c1fdc348fa56fea5457239bbf"
+    },
+    {
+      "path": "models/entrance-apron.fbx",
+      "bytes": 15660,
+      "sha256": "8ef3a8304366b55d0abdd5f5dfcd449d6a4fb8af481890ebee31bd9f5ce58acc"
+    },
+    {
+      "path": "models/facade-0-0.fbx",
+      "bytes": 413852,
+      "sha256": "b1cd4ce08ea2d174618838866e2b9e0b36f07106e57bfd7b4cf8095b26745942"
+    },
+    {
+      "path": "models/facade-0-1.fbx",
+      "bytes": 415148,
+      "sha256": "9a1d26cfdd48adeffe6eaa66dfc5cdffcbc2683cc2c61e38b382a997a2d44bf0"
+    },
+    {
+      "path": "models/facade-0-2.fbx",
+      "bytes": 414380,
+      "sha256": "a9f1e4153e7e73be77a5e2cb5d8c64ede0ef249fba74ff60fdb5b0ef568de366"
+    },
+    {
+      "path": "models/facade-0-3.fbx",
+      "bytes": 410876,
+      "sha256": "0ccd828677aab148db3309fb8f1287dc1aa28532c00326d6286456592e81fbff"
+    },
+    {
+      "path": "models/facade-1-0.fbx",
+      "bytes": 5214076,
+      "sha256": "d7e394902ac433ec63ed42a0f94d810b9cbcdf8a907c9ea8a3eb4d82991ca8a8"
+    },
+    {
+      "path": "models/facade-1-1.fbx",
+      "bytes": 5272572,
+      "sha256": "d53e3448983f24e2d6b46cb4eef10fe47a45b972e21585a81481aa45979681fa"
+    },
+    {
+      "path": "models/facade-1-2.fbx",
+      "bytes": 5265100,
+      "sha256": "51511ba5e66f370e9e37f2c46cce0684ae08c8f93396ba0356556ba2d53f55d5"
+    },
+    {
+      "path": "models/facade-1-3.fbx",
+      "bytes": 5127452,
+      "sha256": "4d9e01203d4bb82aaa43f4ae85e694711a1498ad48d8aff66185a00ddb77d353"
+    },
+    {
+      "path": "models/facade-2-0.fbx",
+      "bytes": 1600556,
+      "sha256": "168fd07307e92372727b5c8c242db6519b18c095e28d3178f0abed41ef6c6778"
+    },
+    {
+      "path": "models/facade-2-1.fbx",
+      "bytes": 1616908,
+      "sha256": "14ce86f450855defbeb2f06f31d1e522c0b3b09392b8b12767c78cacd79422c6"
+    },
+    {
+      "path": "models/facade-2-2.fbx",
+      "bytes": 1613852,
+      "sha256": "1cbc4d3c3c0555ec6f21a7efc80cedaf264bf2f6822897f4ed7e58037860cd39"
+    },
+    {
+      "path": "models/facade-2-3.fbx",
+      "bytes": 1581932,
+      "sha256": "c342336033777b3249dae97cfc5d7f82549c337b8fadbcd86ccd484e86f5ca44"
+    },
+    {
+      "path": "models/facade-3-0.fbx",
+      "bytes": 4743516,
+      "sha256": "0fff6b52490951134ed4aab7530bdd0abcefd5fd54f0b9bff3eb382b441a9f6e"
+    },
+    {
+      "path": "models/facade-3-1.fbx",
+      "bytes": 4796684,
+      "sha256": "5cb00f13c46d349fe545d4069c435dcfadc511b0bd8b2bbbc6e60c8a9a089632"
+    },
+    {
+      "path": "models/facade-3-2.fbx",
+      "bytes": 4785756,
+      "sha256": "554384107db2b1f2bfc2f43d62159c761b7bd901b165429cfc2e32647b4b9c91"
+    },
+    {
+      "path": "models/facade-3-3.fbx",
+      "bytes": 4665532,
+      "sha256": "4fa0eca4ff0aea53bcc6690a90397f60315c35391a87413bbc55cfbcc2b0364d"
+    },
+    {
+      "path": "models/facade-4-0.fbx",
+      "bytes": 414108,
+      "sha256": "c51ae75a1d165c093f0bc2029f2cb470b6efb0a9ff389a8ed7578b2bca2c8ca5"
+    },
+    {
+      "path": "models/facade-4-1.fbx",
+      "bytes": 414892,
+      "sha256": "b9364772ba05181978600a69984d650039cd4f545c5207d003c3f251818ef4b9"
+    },
+    {
+      "path": "models/facade-4-2.fbx",
+      "bytes": 414716,
+      "sha256": "13c432a57918e20923731c2e763f83a74168ba7c5715ec3471324d421ee2b1df"
+    },
+    {
+      "path": "models/facade-4-3.fbx",
+      "bytes": 410732,
+      "sha256": "36a0a779b492e67db22a39b5f846c125eeee6d2f4e0bf371d3bc8cc66879ccee"
+    },
+    {
+      "path": "models/facade-5-0.fbx",
+      "bytes": 3284316,
+      "sha256": "627481b3aacfb5c5f0c43fa7ab9ccf306437a95cb73b794b2b8600a56e3152d8"
+    },
+    {
+      "path": "models/facade-5-1.fbx",
+      "bytes": 3313116,
+      "sha256": "eb8dc16a94be5ba6ec0cafea9dcbcc18aafcd0ff172861c92cfeb211cd3e7a87"
+    },
+    {
+      "path": "models/facade-5-2.fbx",
+      "bytes": 3311468,
+      "sha256": "097e602f2ecd1225e5754ec2895e2ac98290cc40b143db044a3a698de05a8970"
+    },
+    {
+      "path": "models/facade-5-3.fbx",
+      "bytes": 3223724,
+      "sha256": "7f9c1973aaabee2c7dd981369b568b9c9476215bbf525219283e32ecbf15f7c1"
+    },
+    {
+      "path": "models/facade-6-0.fbx",
+      "bytes": 584540,
+      "sha256": "5bf7fdd0427ac72f3ce1ff471a167583b6a9a3e0a97fd5f45fa5b970ea2fb1d7"
+    },
+    {
+      "path": "models/facade-6-1.fbx",
+      "bytes": 588428,
+      "sha256": "38520872d909aacd2357ad7d000cc4badbc84a55a149d1a6f0efe96b997f0a14"
+    },
+    {
+      "path": "models/facade-6-2.fbx",
+      "bytes": 587036,
+      "sha256": "2dddad26ebdfd89f19eaf03d8e3c6176a1df0143abd232e71a6e90e9b5eda760"
+    },
+    {
+      "path": "models/facade-6-3.fbx",
+      "bytes": 578588,
+      "sha256": "fc3a8bc28931fd1c590674580ce47687c132bef984c1fac45663c606468844bd"
+    },
+    {
+      "path": "models/facade-junctions-0.fbx",
+      "bytes": 71516,
+      "sha256": "ce723a95720195613d05f658579b0ac928f2d44e423f5678f3f9e0f60cc87d66"
+    },
+    {
+      "path": "models/facade-junctions-1.fbx",
+      "bytes": 71564,
+      "sha256": "a35842549a135a0e5c2aa51f61222ebc8b50b082c493584fb16f787de35e5330"
+    },
+    {
+      "path": "models/facade-junctions-2.fbx",
+      "bytes": 71564,
+      "sha256": "946b4f764c4a90ab2d052ca7390a2d600fac1aaa644217f055b7499e159084ab"
+    },
+    {
+      "path": "models/facade-junctions-3.fbx",
+      "bytes": 71564,
+      "sha256": "4086756df5428387ecaab91654b3e6792b1c7f1ba2071561e2c650863b78697a"
+    },
+    {
+      "path": "models/facade-trim-0.fbx",
+      "bytes": 135596,
+      "sha256": "159bc613030ccd9eb8a1315fa6e7c2c73b57069101f41953af70c5306f18daac"
+    },
+    {
+      "path": "models/facade-trim-1.fbx",
+      "bytes": 135532,
+      "sha256": "e8f89c097958efb1757642639feb16114208dbce2148ac8856c248b7a55aa207"
+    },
+    {
+      "path": "models/facade-trim-2.fbx",
+      "bytes": 135564,
+      "sha256": "8c39f2c9d9d8245284e0d3cc562dcb4d5b52065dd3937b9c6bf8f57823182878"
+    },
+    {
+      "path": "models/facade-trim-3.fbx",
+      "bytes": 135596,
+      "sha256": "3c0a2d0d98f26f0d4f655e52c95eb54dfe690a4d62d8dd6a9c39444f53630b2c"
+    },
+    {
+      "path": "models/facade-trim-4.fbx",
+      "bytes": 135612,
+      "sha256": "e35c44a7fc09c80e6f744cd78a0e525ec86c65ffabe3029f127035a183c6c6fe"
+    },
+    {
+      "path": "models/facade-trim-5.fbx",
+      "bytes": 135500,
+      "sha256": "1cd30b1ab3c7c3ab9e4dc39c52120169820e06e5243b37f41bf88db64a064baa"
+    },
+    {
+      "path": "models/facade-trim-6.fbx",
+      "bytes": 135532,
+      "sha256": "37b66721e0e5e2d0259e179c3597c73a270f3948676f92f5cafa330f9dba301b"
+    },
+    {
+      "path": "models/floor-0.fbx",
+      "bytes": 18972,
+      "sha256": "cf84b06015362ed8e5480c1f4414cd7ab393532ceebbe025ce907cef6def344d"
+    },
+    {
+      "path": "models/floor-1.fbx",
+      "bytes": 54524,
+      "sha256": "5b8eec3b81f396c29be421d3448ab9cfab844ab1c438223430bdf0f8f4d2c22d"
+    },
+    {
+      "path": "models/floor-2.fbx",
+      "bytes": 54796,
+      "sha256": "50213e5488c6feb1ddc0060314a0cb588f0dd9a93fe58c5d9594547916c155a4"
+    },
+    {
+      "path": "models/floor-3.fbx",
+      "bytes": 56028,
+      "sha256": "265fd69e6b1b264d4d326a8b177536c20225b1a246f9fab7209484a8b77b95f3"
+    },
+    {
+      "path": "models/floor-pattern-0.fbx",
+      "bytes": 160908,
+      "sha256": "55cd2f91f7688cfbab7f74e85cb0c2615e1d1b2a131e5a3f441baad1df92a7b5"
+    },
+    {
+      "path": "models/floor-pattern-1.fbx",
+      "bytes": 160796,
+      "sha256": "69c6dc074a99a64d4b986d6f668896cbb324661a26d0824b478a3b40b44685f3"
+    },
+    {
+      "path": "models/floor-pattern-2.fbx",
+      "bytes": 160892,
+      "sha256": "20cafc08b83c7ad592585233b63c0c9df6bdf97dd67a6ff4082ed427a6044c23"
+    },
+    {
+      "path": "models/hall-ceremonial-ends.fbx",
+      "bytes": 457548,
+      "sha256": "59f92d813a84ab9a3bc5a3f731dc7ddb9e4bb1b393a9608fd409b0fbce9f26a6"
+    },
+    {
+      "path": "models/hall-chandeliers.fbx",
+      "bytes": 102780,
+      "sha256": "692bf5d85c06c05e2d108740228fb27e0949868c7cbcd78aa036f3877d2cf87e"
+    },
+    {
+      "path": "models/hall-panelling.fbx",
+      "bytes": 71100,
+      "sha256": "5fb3e3bef1553188c265657f3f2fe1a34541eca7c00311d00d3f2b498d627297"
+    },
+    {
+      "path": "models/hall-parquet.fbx",
+      "bytes": 89292,
+      "sha256": "df14d248b801dd101cfc32e7da28890185a2727044cc9e306d070adeef870a17"
+    },
+    {
+      "path": "models/hall-piers.fbx",
+      "bytes": 537356,
+      "sha256": "bc0324acd8389e8f17286d6f138acf56c48117257a736a7405a5f3a6cf514a81"
+    },
+    {
+      "path": "models/hall-portals.fbx",
+      "bytes": 103372,
+      "sha256": "b81db85f9a5cd27fcce21c8bcabc6dd73d0f804392c45203335d2cff7d6d3f0a"
+    },
+    {
+      "path": "models/hall-trusses.fbx",
+      "bytes": 393980,
+      "sha256": "de6747330604aadfc4db48f7f0a150a600716bbfaa45ac599665313e21be2229"
+    },
+    {
+      "path": "models/hall-windows.fbx",
+      "bytes": 1882524,
+      "sha256": "948c5968d5af94e6b94f03874f41eedb091321612ede7011b04d921260bb2a93"
+    },
+    {
+      "path": "models/interior-0.fbx",
+      "bytes": 113564,
+      "sha256": "e755d29a22989f684405032f9846e9df5f461e06909ad1387bea30d871b45f6a"
+    },
+    {
+      "path": "models/interior-1.fbx",
+      "bytes": 113628,
+      "sha256": "9d545776801fc667194250b829ae623b000fc21b11c80c1c8fafb59a07cf9aed"
+    },
+    {
+      "path": "models/interior-2.fbx",
+      "bytes": 111164,
+      "sha256": "ccd4b547e02c6de83f0e66033b46b3ae3eba96a64fd4291994bccb41f8197e52"
+    },
+    {
+      "path": "models/interior-3.fbx",
+      "bytes": 110492,
+      "sha256": "b12e3cb0619ecc8142967e97bca6c11cef121b895776b15055ef6afe6acb95d2"
+    },
+    {
+      "path": "models/lamps-0.fbx",
+      "bytes": 40492,
+      "sha256": "a38af4b838f887097aab254afdd7b188e22e718276485116e3a0268235d059e0"
+    },
+    {
+      "path": "models/lamps-1.fbx",
+      "bytes": 39852,
+      "sha256": "dcc6d853f8d33a788104698e5a8fe9fb825dc07cd28537d5ab9b587ca34435d4"
+    },
+    {
+      "path": "models/lamps-2.fbx",
+      "bytes": 40444,
+      "sha256": "5b69eec63e01835fdc720e0bc3be1282774a805eeeee00bc2e0535602cf6df79"
+    },
+    {
+      "path": "models/roof-chimneys.fbx",
+      "bytes": 257068,
+      "sha256": "5e8bd82576cc31f3ff091b1c325b37bda0bb4815450c0980e86095330300d5e6"
+    },
+    {
+      "path": "models/roof-dormers.fbx",
+      "bytes": 947052,
+      "sha256": "f16a3467b1517661634b0a51f5cfad6ca4c53fff918e11ffa8f29646d0bf5fcb"
+    },
+    {
+      "path": "models/roof-pinnacles.fbx",
+      "bytes": 460172,
+      "sha256": "268b5439b7bc489ac56d6236db26dbec33944c1570c3c0a804fa2b6df600ee05"
+    },
+    {
+      "path": "models/roof-ridges.fbx",
+      "bytes": 21612,
+      "sha256": "89edc573bf21986a4a3926514730ed3d8b6594e0128c22c219d9db5655d667bb"
+    },
+    {
+      "path": "models/roof-surfaces-fixed.glb",
+      "bytes": 170984,
+      "sha256": "e8ffe31b8b5ba09590a1990ec701b050e2e6af4ed6eda6bedf20fc864821cbaf"
+    },
+    {
+      "path": "models/roof-surfaces.fbx",
+      "bytes": 169868,
+      "sha256": "d68212455a5cecbad7760b6068f5d0d47dbf85b99057e4931d282fa24088f757"
+    },
+    {
+      "path": "models/stair-0-0.fbx",
+      "bytes": 1734716,
+      "sha256": "0c5d475dfa0c1d391ef0aef961c645f53d7adacb3c2bb7343ddc1e21ac8a116e"
+    },
+    {
+      "path": "models/stair-0-1.fbx",
+      "bytes": 1924396,
+      "sha256": "49516143ad0f39228b8eb80d64265f9ac889c9b60098de9832d2c1f5fec0944d"
+    },
+    {
+      "path": "models/stair-0-2.fbx",
+      "bytes": 1922124,
+      "sha256": "12f800680aa71560d29f83dfb1c2e8ee69cbdf9111e22c27c496fef918524f69"
+    },
+    {
+      "path": "models/stair-0-3.fbx",
+      "bytes": 594908,
+      "sha256": "075024966cc77491febe0d6941a85ed1406cdeb5debd80d064adff779060033d"
+    },
+    {
+      "path": "models/stair-1-0.fbx",
+      "bytes": 1733948,
+      "sha256": "4043ec99c70c7a76b07365f7fae308c72cc6289d257d5bae476ad6846c9d7687"
+    },
+    {
+      "path": "models/stair-1-1.fbx",
+      "bytes": 1921500,
+      "sha256": "c9139739b3cce1248d7f527acb30e55f0cf6cb91a547b2e300b9c275c65fc989"
+    },
+    {
+      "path": "models/stair-1-2.fbx",
+      "bytes": 1919180,
+      "sha256": "a829eb00c71fbac479911455c49c251918b45a7bc15857fd8c8d57721af05c2f"
+    },
+    {
+      "path": "models/stair-1-3.fbx",
+      "bytes": 585100,
+      "sha256": "782bacedded11cef382ee277e41fda37fe0863cf3dd64fdf16a01a27110647c5"
+    },
+    {
+      "path": "models/stair-2-0.fbx",
+      "bytes": 1753644,
+      "sha256": "fbba217ed4a96b66b0dc73ccf179db0c8ee1f57532599e6261c27f034cf4c318"
+    },
+    {
+      "path": "models/stair-2-1.fbx",
+      "bytes": 1943612,
+      "sha256": "d9dabd5595e97ed53c6ea0c862d7fdb2f4b551a55f741d5c58439ab59e2bfd09"
+    },
+    {
+      "path": "models/stair-2-2.fbx",
+      "bytes": 1941868,
+      "sha256": "59f4e4d13d40135756b62a2869d7a0a70b000ad356ab74038ace44f6878b930e"
+    },
+    {
+      "path": "models/stair-2-3.fbx",
+      "bytes": 601852,
+      "sha256": "7ff2dec82a518ba4b6dd8d3d076fe714dd8469f3e5b01f6125db5c84faecd211"
+    },
+    {
+      "path": "models/stair-surround-0-0.fbx",
+      "bytes": 490316,
+      "sha256": "c25c62aace80767b6116c83d86b321a0a90382d6ad80b6a87d7d6c165a609394"
+    },
+    {
+      "path": "models/stair-surround-0-1.fbx",
+      "bytes": 492780,
+      "sha256": "823403b30c911966d9e7837bd08e628bdfc2c70bbb24ba05102b20cbf624a1d6"
+    },
+    {
+      "path": "models/stair-surround-0-2.fbx",
+      "bytes": 491708,
+      "sha256": "deb1d5811426560155254b45074995c015f4b4ff582ea6c369d19af6d14c6a26"
+    },
+    {
+      "path": "models/stair-surround-1-0.fbx",
+      "bytes": 488252,
+      "sha256": "a7d55bdc288f7b5e15bf67b41ab05fc5256d0707a3932586ae69a7b6bf037be2"
+    },
+    {
+      "path": "models/stair-surround-1-1.fbx",
+      "bytes": 490780,
+      "sha256": "0fe9f325b8c48b6e4ab51220b60fa7a4be6d79da106df266968f81b0bc8e265c"
+    },
+    {
+      "path": "models/stair-surround-1-2.fbx",
+      "bytes": 489452,
+      "sha256": "cd3788fea48207e5f88894b4b224548584ededcce9c2e0d54c0ed5b7c462585c"
+    },
+    {
+      "path": "models/stair-surround-2-0.fbx",
+      "bytes": 497244,
+      "sha256": "2c722515423ebcde8eba731fc8420067f094697f346633130ad2de8ee9c32d4d"
+    },
+    {
+      "path": "models/stair-surround-2-1.fbx",
+      "bytes": 497932,
+      "sha256": "43c866a1c0b80d7c12efa230ee08038df24e8745f84285787d7ffd5c66f87400"
+    },
+    {
+      "path": "models/stair-surround-2-2.fbx",
+      "bytes": 497212,
+      "sha256": "4b8ff02151c34c0b356b5838c6ea50a107cc012560b1ff738e51d85e5c647c4d"
+    },
+    {
+      "path": "models/tower-belfry.fbx",
+      "bytes": 358940,
+      "sha256": "e14cd5ed9dcef707ee63ed283b717c9d9087ece384d2ff69bafce936b5fa311a"
+    },
+    {
+      "path": "models/tower-buttresses.fbx",
+      "bytes": 80556,
+      "sha256": "5aa91db696fd49999d15167d1e2488e07ca616fb58f7c30dbd051ca959d9ac90"
+    },
+    {
+      "path": "models/tower-clocks.fbx",
+      "bytes": 482908,
+      "sha256": "8bfeefb3b27916bc1d8e233ca432d8548e80bf1618ad6d76382d115e0934c933"
+    },
+    {
+      "path": "models/tower-floor.fbx",
+      "bytes": 82460,
+      "sha256": "2f3cb071d0be830fd366318414e391433876e2924242edc7d0f84848dc7b6737"
+    },
+    {
+      "path": "models/tower-lancet-shaft.fbx",
+      "bytes": 732300,
+      "sha256": "04a7d125c71b6f9c225e74af743528eb9503e3dc1c8e87367a32d14baac43773"
+    },
+    {
+      "path": "models/tower-pinnacles.fbx",
+      "bytes": 157516,
+      "sha256": "18d43f16a669dbacc64cffa912aa1c0eebe109ed9bd222c0a451d2c16bf63543"
+    },
+    {
+      "path": "models/tower-portal.fbx",
+      "bytes": 269564,
+      "sha256": "36e1b75174eb335695e0aac430f69b0afce7a90f3617021b848c405cbc8d56ea"
+    },
+    {
+      "path": "models/tower-spire-dormers.fbx",
+      "bytes": 340252,
+      "sha256": "447d7f5c94a8256ca179875db123e4cc34a56be0290c4411e18148dd252a733b"
+    },
+    {
+      "path": "models/tower-spire.fbx",
+      "bytes": 88652,
+      "sha256": "851b286755daab11d8fef80ada96a20a0bd06036c1ca3c19d9e0fce2c24a05b2"
+    },
+    {
+      "path": "models/tower-stone.fbx",
+      "bytes": 140012,
+      "sha256": "2bb067371eae860cdb60f18417859d4aff3b2377f0ce47f01b15750a66192035"
+    },
+    {
+      "path": "regression-results.json",
+      "bytes": 638,
+      "sha256": "b50c5f3227b4ad9fe0ff4cd419ee0e34368aa4a26d325817bae213232d123c51"
+    },
+    {
+      "path": "regression.py",
+      "bytes": 1823,
+      "sha256": "262f4d9e0b04b3cf036a2c7e55667854f7e0fa8f173f04894133f00e6d0fd85f"
+    },
+    {
+      "path": "textures/glass.png",
+      "bytes": 10705,
+      "sha256": "9dbf0d4db0e8fac153c67351dc96b78fb18627e759fb18c72ae66ab2f3e998b1"
+    },
+    {
+      "path": "textures/granite.png",
+      "bytes": 38574,
+      "sha256": "1b2701ddedb559ca2d28e5ec4715550a8299a622b748aee9ecfd59549f25c49b"
+    },
+    {
+      "path": "textures/light.png",
+      "bytes": 60767,
+      "sha256": "6378d37b956938d59378d1d06b9b7c63be066bb8f00df0a0d869e7efaa679010"
+    },
+    {
+      "path": "textures/oak.png",
+      "bytes": 44178,
+      "sha256": "04f4cc2a5c217bd1836c39088aeaeafeea7b29dbd6fc798bd3b306c84d09f67a"
+    },
+    {
+      "path": "textures/plaster.png",
+      "bytes": 63257,
+      "sha256": "27be071d6b9b6b1e0ffe05f606a49a28af6479e1ccb006f0ae20b3f9026ffed6"
+    },
+    {
+      "path": "textures/rust.png",
+      "bytes": 43898,
+      "sha256": "3d2df292a958f347a054d0a0924d9c6eb221637306e5527c69172b8b8e4805f5"
+    },
+    {
+      "path": "textures/slate.png",
+      "bytes": 35130,
+      "sha256": "8b6dceee832ea94fc59277f9e37690d3727c36edee397f587ffca15f01e11560"
+    },
+    {
+      "path": "textures/stone.png",
+      "bytes": 51270,
+      "sha256": "7d9c4e25e220fb90641be1286898f1760e2a347185405da328130b0c35fd8e53"
+    },
+    {
+      "path": "validate.py",
+      "bytes": 10857,
+      "sha256": "c79c29cd260588cb6d4d0b501a1d0f0132c084402ba041954284a763ff9efe47"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 4657,
+      "sha256": "c3be8b36007e5e464857e96725b6eaef327b3a7752db7fd52e8e28f94d27363e"
+    }
+  ],
+  "roof": "models/roof-surfaces-fixed.glb"
+}

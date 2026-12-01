@@ -1,0 +1,159 @@
+{
+  "components": [
+    {
+      "name": "Traceried facade bay H3",
+      "mesh": "Traceried facade bay H3 / shared definition",
+      "instances": 88,
+      "mirror": true,
+      "parameters": "Half component + live Mirror"
+    },
+    {
+      "name": "Traceried facade bay H5",
+      "mesh": "Traceried facade bay H5 / shared definition",
+      "instances": 88,
+      "mirror": true,
+      "parameters": "Half component + live Mirror"
+    },
+    {
+      "name": "Traceried facade bay H7",
+      "mesh": "Traceried facade bay H7 / shared definition",
+      "instances": 176,
+      "mirror": true,
+      "parameters": "Half component + live Mirror"
+    },
+    {
+      "name": "Great Hall tall traceried bay",
+      "mesh": "Great Hall tall traceried bay / shared definition",
+      "instances": 12,
+      "mirror": true,
+      "parameters": "Half component + live Mirror"
+    },
+    {
+      "name": "Gothic vaulted arcade",
+      "mesh": "Gothic vaulted arcade / shared definition",
+      "instances": 90,
+      "mirror": true,
+      "parameters": "Half component + live Mirror"
+    },
+    {
+      "name": "Encaustic floor bay",
+      "mesh": "Encaustic floor bay / shared definition",
+      "instances": 36,
+      "mirror": false,
+      "parameters": "Parameterized reusable geometry"
+    },
+    {
+      "name": "Crocketed pinnacle",
+      "mesh": "Crocketed pinnacle / shared definition",
+      "instances": 51,
+      "mirror": true,
+      "parameters": "Half component + live Mirror"
+    },
+    {
+      "name": "Gabled dormer",
+      "mesh": "Gabled dormer / shared definition",
+      "instances": 40,
+      "mirror": true,
+      "parameters": "Half component + live Mirror"
+    },
+    {
+      "name": "Triple flue chimney",
+      "mesh": "Triple flue chimney / shared definition",
+      "instances": 15,
+      "mirror": true,
+      "parameters": "Half component + live Mirror"
+    },
+    {
+      "name": "Pierced stone balustrade panel",
+      "mesh": "Pierced stone balustrade panel / shared definition",
+      "instances": 1188,
+      "mirror": true,
+      "parameters": "Half component + live Mirror"
+    },
+    {
+      "name": "Hammerbeam Gothic hall truss",
+      "mesh": "Hammerbeam Gothic hall truss / shared definition",
+      "instances": 7,
+      "mirror": true,
+      "parameters": "Half component + live Mirror"
+    },
+    {
+      "name": "Bronze lantern",
+      "mesh": "Bronze lantern / shared definition",
+      "instances": 15,
+      "mirror": true,
+      "parameters": "Half component + live Mirror"
+    },
+    {
+      "name": "Curved stairwell Gothic arcade",
+      "mesh": "Curved stairwell Gothic arcade / shared definition",
+      "instances": 36,
+      "mirror": true,
+      "parameters": "Half component + live Mirror"
+    },
+    {
+      "name": "Carved interior door surround",
+      "mesh": "Carved interior door surround / shared definition",
+      "instances": 96,
+      "mirror": true,
+      "parameters": "Half component + live Mirror"
+    },
+    {
+      "name": "Great Hall clustered pier",
+      "mesh": "Great Hall clustered pier / shared definition",
+      "instances": 14,
+      "mirror": true,
+      "parameters": "Half component + live Mirror"
+    },
+    {
+      "name": "Great Hall rose window and ceremonial end",
+      "mesh": "Great Hall rose window and ceremonial end / shared definition",
+      "instances": 2,
+      "mirror": true,
+      "parameters": "Half component + live Mirror"
+    },
+    {
+      "name": "Great Hall ceremonial door",
+      "mesh": "Great Hall ceremonial door / shared definition",
+      "instances": 2,
+      "mirror": true,
+      "parameters": "Half component + live Mirror"
+    },
+    {
+      "name": "Tower shaft / side lancets",
+      "mesh": "Tower shaft / side lancets / shared definition",
+      "instances": 2,
+      "mirror": true,
+      "parameters": "Half component + live Mirror"
+    },
+    {
+      "name": "Tower shaft / portal and lancets",
+      "mesh": "Tower shaft / portal and lancets / shared definition",
+      "instances": 2,
+      "mirror": true,
+      "parameters": "Half component + live Mirror"
+    },
+    {
+      "name": "Waterhouse clock dial and hands",
+      "mesh": "Waterhouse clock dial and hands / shared definition",
+      "instances": 4,
+      "mirror": false,
+      "parameters": "Parameterized reusable geometry"
+    },
+    {
+      "name": "Grand Waterhouse entrance portal",
+      "mesh": "Grand Waterhouse entrance portal / shared definition",
+      "instances": 1,
+      "mirror": true,
+      "parameters": "Half component + live Mirror"
+    },
+    {
+      "name": "Belfry lancet and louvres",
+      "mesh": "Belfry lancet and louvres / shared definition",
+      "instances": 12,
+      "mirror": true,
+      "parameters": "Half component + live Mirror"
+    }
+  ],
+  "design": "Edit master mesh once; linked copies and live Mirror propagate changes; export bakes copies only."
+}

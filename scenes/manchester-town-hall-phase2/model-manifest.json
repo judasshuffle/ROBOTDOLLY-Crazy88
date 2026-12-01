@@ -1,0 +1,2743 @@
+{
+  "models": [
+    {
+      "name": "arcade-0",
+      "file": "models/arcade-0.fbx",
+      "sha256": "2ac1763acc10292f50cae4b2d1eb6c5edc79a34d7724334d7e88a6c36e6f7a64",
+      "bytes": 3781676,
+      "triangles": 110400,
+      "center": [
+        -0.07800102233886719,
+        2.325000047683716,
+        -7.3644561767578125
+      ],
+      "dimensions": [
+        75.43600463867188,
+        4.650000095367432,
+        84.76837158203125
+      ],
+      "source_instances": 30,
+      "materials": [
+        "MTH / plaster",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / stone",
+        "MTH / brass"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "arcade-1",
+      "file": "models/arcade-1.fbx",
+      "sha256": "5b43037a9aa20bb96c39c018b93767b362148d1c076d03f3b62c84cd5d10a556",
+      "bytes": 3754748,
+      "triangles": 110400,
+      "center": [
+        -0.07800102233886719,
+        8.255000114440918,
+        -7.3644561767578125
+      ],
+      "dimensions": [
+        75.43600463867188,
+        6.510000228881836,
+        84.76837158203125
+      ],
+      "source_instances": 30,
+      "materials": [
+        "MTH / plaster",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / stone",
+        "MTH / brass"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "arcade-2",
+      "file": "models/arcade-2.fbx",
+      "sha256": "2d4f9b7090999423a601ad6a7043506ba19200da4524256b4c6e1ff4223a7d78",
+      "bytes": 3755980,
+      "triangles": 110400,
+      "center": [
+        -0.07800102233886719,
+        15.255000114440918,
+        -7.3644561767578125
+      ],
+      "dimensions": [
+        75.43600463867188,
+        6.510000228881836,
+        84.76837158203125
+      ],
+      "source_instances": 30,
+      "materials": [
+        "MTH / plaster",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / stone",
+        "MTH / brass"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "attic-ceiling",
+      "file": "models/attic-ceiling.fbx",
+      "sha256": "11a145f9df2eac79540b71377595198da20c271c5fda57198fb703f6f34c12c8",
+      "bytes": 87116,
+      "triangles": 236,
+      "center": [
+        -0.008329391479492188,
+        21.850000381469727,
+        2.27886962890625
+      ],
+      "dimensions": [
+        93.79612731933594,
+        0.2999992370605469,
+        106.02552032470703
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / plaster"
+      ],
+      "removed_degenerate": 2
+    },
+    {
+      "name": "court-paving-cooper",
+      "file": "models/court-paving-cooper.fbx",
+      "sha256": "8845474c8549b1c497a19ddb7314229fe1c7697d177607126453c0fd6102a796",
+      "bytes": 15708,
+      "triangles": 12,
+      "center": [
+        7.228332042694092,
+        -0.15000000596046448,
+        26.401077270507812
+      ],
+      "dimensions": [
+        16.0440731048584,
+        0.30000001192092896,
+        11.556219100952148
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / paving"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "court-paving-lloyd",
+      "file": "models/court-paving-lloyd.fbx",
+      "sha256": "a36aa62ffe7a182d4b0d03ee221238a9c68a792368ea8fa4e6a84ff393aeae3e",
+      "bytes": 15692,
+      "triangles": 12,
+      "center": [
+        20.523595809936523,
+        -0.15000000596046448,
+        -14.270086288452148
+      ],
+      "dimensions": [
+        10.546454429626465,
+        0.30000001192092896,
+        17.27823257446289
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / paving"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "court-paving-princess",
+      "file": "models/court-paving-princess.fbx",
+      "sha256": "7e0bb0f2ebea95542fd046eea858e95d1b97f1fdf39c5ab6b99c2687fb3f6bc5",
+      "bytes": 15692,
+      "triangles": 12,
+      "center": [
+        -10.77917766571045,
+        -0.15000000596046448,
+        -9.33344841003418
+      ],
+      "dimensions": [
+        15.258699417114258,
+        0.30000001192092896,
+        27.151508331298828
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / paving"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "court-walls-0",
+      "file": "models/court-walls-0.fbx",
+      "sha256": "a933c4d2bb9627a4a4203e0254d837786b3146b2b1dcaa3b493a1471ae075c03",
+      "bytes": 75452,
+      "triangles": 216,
+      "center": [
+        3.6972570419311523,
+        2.3499999046325684,
+        4.634992599487305
+      ],
+      "dimensions": [
+        44.587486267089844,
+        4.699999809265137,
+        55.4883918762207
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / stone"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "court-walls-1",
+      "file": "models/court-walls-1.fbx",
+      "sha256": "c6e496e05f359eb258bcd4d59b98c8dd232999641cd3b8f51ddd14255b6507d7",
+      "bytes": 73852,
+      "triangles": 144,
+      "center": [
+        3.6972570419311523,
+        8.350000381469727,
+        4.634992599487305
+      ],
+      "dimensions": [
+        44.587486267089844,
+        6.699999809265137,
+        55.4883918762207
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / stone"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "court-walls-2",
+      "file": "models/court-walls-2.fbx",
+      "sha256": "8b3f0ae42bf37d143ad67a66a9e93af77d6427c8e561a3dfaa3bd3d6b1f99369",
+      "bytes": 73836,
+      "triangles": 144,
+      "center": [
+        3.6972570419311523,
+        15.350000381469727,
+        4.634992599487305
+      ],
+      "dimensions": [
+        44.587486267089844,
+        6.700000762939453,
+        55.4883918762207
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / stone"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "court-walls-3",
+      "file": "models/court-walls-3.fbx",
+      "sha256": "ebfdcf5f53ada5a031df59c1fc21acd96e7d3446769db5134bf9dbd78afc5948",
+      "bytes": 73836,
+      "triangles": 144,
+      "center": [
+        3.6972570419311523,
+        20.5,
+        4.634992599487305
+      ],
+      "dimensions": [
+        44.587486267089844,
+        3.0,
+        55.4883918762207
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / stone"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "crazy88-reused",
+      "file": "models/crazy88-reused.fbx",
+      "sha256": "068a6d764581594d02e4ea8613ab194679f60341a3d109c8edf6f3039dcbfa6f",
+      "bytes": 84396,
+      "triangles": 840,
+      "center": [
+        4.522537708282471,
+        12.0,
+        -18.691089630126953
+      ],
+      "dimensions": [
+        18.66173553466797,
+        24.0,
+        33.66984558105469
+      ],
+      "source_instances": 14,
+      "materials": [
+        "MTH / stone"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "doors-0",
+      "file": "models/doors-0.fbx",
+      "sha256": "709e571010672a691b34c8e216c31db808c47df9fc3edfd60d4524d89d3f63c5",
+      "bytes": 977276,
+      "triangles": 27900,
+      "center": [
+        -0.008331298828125,
+        1.4250000715255737,
+        1.4150886535644531
+      ],
+      "dimensions": [
+        70.97000122070312,
+        2.549999952316284,
+        76.98426818847656
+      ],
+      "source_instances": 25,
+      "materials": [
+        "MTH / light"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "doors-1",
+      "file": "models/doors-1.fbx",
+      "sha256": "e3d1d8170357239a3599b4b20d075535874e4867958f92bdd01cbd3921f07efe",
+      "bytes": 971084,
+      "triangles": 27900,
+      "center": [
+        -0.008331298828125,
+        6.425000190734863,
+        1.4150886535644531
+      ],
+      "dimensions": [
+        70.97000122070312,
+        2.549999713897705,
+        76.98426818847656
+      ],
+      "source_instances": 25,
+      "materials": [
+        "MTH / light"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "doors-2",
+      "file": "models/doors-2.fbx",
+      "sha256": "77ebae729347c34b3341fbcf395e5d1d13b292538427f00f3c78a03f7391c8af",
+      "bytes": 911484,
+      "triangles": 25668,
+      "center": [
+        -0.008331298828125,
+        13.424999237060547,
+        1.4150886535644531
+      ],
+      "dimensions": [
+        70.97000122070312,
+        2.5500001907348633,
+        76.98426818847656
+      ],
+      "source_instances": 23,
+      "materials": [
+        "MTH / light"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "doors-3",
+      "file": "models/doors-3.fbx",
+      "sha256": "251427f33c481973388f5f1e959a84ef2e01d36c1fdc348fa56fea5457239bbf",
+      "bytes": 908220,
+      "triangles": 25668,
+      "center": [
+        -0.008331298828125,
+        20.424999237060547,
+        1.4150886535644531
+      ],
+      "dimensions": [
+        70.97000122070312,
+        2.5500011444091797,
+        76.98426818847656
+      ],
+      "source_instances": 23,
+      "materials": [
+        "MTH / light"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "entrance-apron",
+      "file": "models/entrance-apron.fbx",
+      "sha256": "8ef3a8304366b55d0abdd5f5dfcd449d6a4fb8af481890ebee31bd9f5ce58acc",
+      "bytes": 15660,
+      "triangles": 12,
+      "center": [
+        -0.008330345153808594,
+        -0.15000000596046448,
+        -59.22601318359375
+      ],
+      "dimensions": [
+        12.0,
+        0.30000001192092896,
+        8.0
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / paving"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-0-0",
+      "file": "models/facade-0-0.fbx",
+      "sha256": "b1cd4ce08ea2d174618838866e2b9e0b36f07106e57bfd7b4cf8095b26745942",
+      "bytes": 413852,
+      "triangles": 5160,
+      "center": [
+        -46.154029846191406,
+        2.5,
+        -46.399192810058594
+      ],
+      "dimensions": [
+        2.404438018798828,
+        5.0,
+        3.9268531799316406
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / stone",
+        "MTH / glass",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / rust",
+        "MTH / joint"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-0-1",
+      "file": "models/facade-0-1.fbx",
+      "sha256": "9a1d26cfdd48adeffe6eaa66dfc5cdffcbc2683cc2c61e38b382a997a2d44bf0",
+      "bytes": 415148,
+      "triangles": 5256,
+      "center": [
+        -46.154029846191406,
+        8.5,
+        -46.399192810058594
+      ],
+      "dimensions": [
+        2.404438018798828,
+        7.0,
+        3.9268531799316406
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / stone",
+        "MTH / glass",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / rust",
+        "MTH / joint"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-0-2",
+      "file": "models/facade-0-2.fbx",
+      "sha256": "a9f1e4153e7e73be77a5e2cb5d8c64ede0ef249fba74ff60fdb5b0ef568de366",
+      "bytes": 414380,
+      "triangles": 5256,
+      "center": [
+        -46.154029846191406,
+        15.5,
+        -46.399192810058594
+      ],
+      "dimensions": [
+        2.404438018798828,
+        7.0,
+        3.9268531799316406
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / stone",
+        "MTH / glass",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / rust",
+        "MTH / joint"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-0-3",
+      "file": "models/facade-0-3.fbx",
+      "sha256": "0ccd828677aab148db3309fb8f1287dc1aa28532c00326d6286456592e81fbff",
+      "bytes": 410876,
+      "triangles": 5064,
+      "center": [
+        -46.154029846191406,
+        20.5,
+        -46.399192810058594
+      ],
+      "dimensions": [
+        2.404438018798828,
+        3.0,
+        3.9268531799316406
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / stone",
+        "MTH / glass",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / rust",
+        "MTH / joint"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-1-0",
+      "file": "models/facade-1-0.fbx",
+      "sha256": "d7e394902ac433ec63ed42a0f94d810b9cbcdf8a907c9ea8a3eb4d82991ca8a8",
+      "bytes": 5214076,
+      "triangles": 154800,
+      "center": [
+        -25.56740951538086,
+        2.5,
+        5.402332305908203
+      ],
+      "dimensions": [
+        43.59138488769531,
+        5.0,
+        100.16749572753906
+      ],
+      "source_instances": 30,
+      "materials": [
+        "MTH / stone",
+        "MTH / glass",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / rust",
+        "MTH / joint"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-1-1",
+      "file": "models/facade-1-1.fbx",
+      "sha256": "d53e3448983f24e2d6b46cb4eef10fe47a45b972e21585a81481aa45979681fa",
+      "bytes": 5272572,
+      "triangles": 157680,
+      "center": [
+        -25.56740951538086,
+        8.5,
+        5.402332305908203
+      ],
+      "dimensions": [
+        43.59138488769531,
+        7.0,
+        100.16749572753906
+      ],
+      "source_instances": 30,
+      "materials": [
+        "MTH / stone",
+        "MTH / glass",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / rust",
+        "MTH / joint"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-1-2",
+      "file": "models/facade-1-2.fbx",
+      "sha256": "51511ba5e66f370e9e37f2c46cce0684ae08c8f93396ba0356556ba2d53f55d5",
+      "bytes": 5265100,
+      "triangles": 157680,
+      "center": [
+        -25.56740951538086,
+        15.5,
+        5.402332305908203
+      ],
+      "dimensions": [
+        43.59138488769531,
+        7.0,
+        100.16749572753906
+      ],
+      "source_instances": 30,
+      "materials": [
+        "MTH / stone",
+        "MTH / glass",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / rust",
+        "MTH / joint"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-1-3",
+      "file": "models/facade-1-3.fbx",
+      "sha256": "4d9e01203d4bb82aaa43f4ae85e694711a1498ad48d8aff66185a00ddb77d353",
+      "bytes": 5127452,
+      "triangles": 151920,
+      "center": [
+        -25.56740951538086,
+        20.5,
+        5.402332305908203
+      ],
+      "dimensions": [
+        43.59138488769531,
+        3.0,
+        100.16749572753906
+      ],
+      "source_instances": 30,
+      "materials": [
+        "MTH / stone",
+        "MTH / glass",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / rust",
+        "MTH / joint"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-2-0",
+      "file": "models/facade-2-0.fbx",
+      "sha256": "168fd07307e92372727b5c8c242db6519b18c095e28d3178f0abed41ef6c6778",
+      "bytes": 1600556,
+      "triangles": 41280,
+      "center": [
+        10.407837867736816,
+        2.5,
+        52.20663070678711
+      ],
+      "dimensions": [
+        29.040388107299805,
+        5.0,
+        7.206146240234375
+      ],
+      "source_instances": 8,
+      "materials": [
+        "MTH / stone",
+        "MTH / glass",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / rust",
+        "MTH / joint"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-2-1",
+      "file": "models/facade-2-1.fbx",
+      "sha256": "14ce86f450855defbeb2f06f31d1e522c0b3b09392b8b12767c78cacd79422c6",
+      "bytes": 1616908,
+      "triangles": 42048,
+      "center": [
+        10.407837867736816,
+        8.5,
+        52.20663070678711
+      ],
+      "dimensions": [
+        29.040388107299805,
+        7.0,
+        7.206146240234375
+      ],
+      "source_instances": 8,
+      "materials": [
+        "MTH / stone",
+        "MTH / glass",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / rust",
+        "MTH / joint"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-2-2",
+      "file": "models/facade-2-2.fbx",
+      "sha256": "1cbc4d3c3c0555ec6f21a7efc80cedaf264bf2f6822897f4ed7e58037860cd39",
+      "bytes": 1613852,
+      "triangles": 42048,
+      "center": [
+        10.407837867736816,
+        15.5,
+        52.20663070678711
+      ],
+      "dimensions": [
+        29.040388107299805,
+        7.0,
+        7.206146240234375
+      ],
+      "source_instances": 8,
+      "materials": [
+        "MTH / stone",
+        "MTH / glass",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / rust",
+        "MTH / joint"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-2-3",
+      "file": "models/facade-2-3.fbx",
+      "sha256": "c342336033777b3249dae97cfc5d7f82549c337b8fadbcd86ccd484e86f5ca44",
+      "bytes": 1581932,
+      "triangles": 40512,
+      "center": [
+        10.407837867736816,
+        20.5,
+        52.20663070678711
+      ],
+      "dimensions": [
+        29.040388107299805,
+        3.0,
+        7.206146240234375
+      ],
+      "source_instances": 8,
+      "materials": [
+        "MTH / stone",
+        "MTH / glass",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / rust",
+        "MTH / joint"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-3-0",
+      "file": "models/facade-3-0.fbx",
+      "sha256": "0fff6b52490951134ed4aab7530bdd0abcefd5fd54f0b9bff3eb382b441a9f6e",
+      "bytes": 4743516,
+      "triangles": 139320,
+      "center": [
+        35.95026397705078,
+        2.5,
+        0.9700908660888672
+      ],
+      "dimensions": [
+        22.911090850830078,
+        5.0,
+        96.13772583007812
+      ],
+      "source_instances": 27,
+      "materials": [
+        "MTH / stone",
+        "MTH / glass",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / rust",
+        "MTH / joint"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-3-1",
+      "file": "models/facade-3-1.fbx",
+      "sha256": "5cb00f13c46d349fe545d4069c435dcfadc511b0bd8b2bbbc6e60c8a9a089632",
+      "bytes": 4796684,
+      "triangles": 141912,
+      "center": [
+        35.95026397705078,
+        8.5,
+        0.9700908660888672
+      ],
+      "dimensions": [
+        22.911090850830078,
+        7.0,
+        96.13772583007812
+      ],
+      "source_instances": 27,
+      "materials": [
+        "MTH / stone",
+        "MTH / glass",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / rust",
+        "MTH / joint"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-3-2",
+      "file": "models/facade-3-2.fbx",
+      "sha256": "554384107db2b1f2bfc2f43d62159c761b7bd901b165429cfc2e32647b4b9c91",
+      "bytes": 4785756,
+      "triangles": 141912,
+      "center": [
+        35.95026397705078,
+        15.5,
+        0.9700908660888672
+      ],
+      "dimensions": [
+        22.911090850830078,
+        7.0,
+        96.13772583007812
+      ],
+      "source_instances": 27,
+      "materials": [
+        "MTH / stone",
+        "MTH / glass",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / rust",
+        "MTH / joint"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-3-3",
+      "file": "models/facade-3-3.fbx",
+      "sha256": "4fa0eca4ff0aea53bcc6690a90397f60315c35391a87413bbc55cfbcc2b0364d",
+      "bytes": 4665532,
+      "triangles": 136728,
+      "center": [
+        35.95026397705078,
+        20.5,
+        0.9700908660888672
+      ],
+      "dimensions": [
+        22.911090850830078,
+        3.0,
+        96.13772583007812
+      ],
+      "source_instances": 27,
+      "materials": [
+        "MTH / stone",
+        "MTH / glass",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / rust",
+        "MTH / joint"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-4-0",
+      "file": "models/facade-4-0.fbx",
+      "sha256": "c51ae75a1d165c093f0bc2029f2cb470b6efb0a9ff389a8ed7578b2bca2c8ca5",
+      "bytes": 414108,
+      "triangles": 5160,
+      "center": [
+        45.56248474121094,
+        2.5,
+        -48.77672576904297
+      ],
+      "dimensions": [
+        3.416248321533203,
+        5.0,
+        3.8747406005859375
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / stone",
+        "MTH / glass",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / rust",
+        "MTH / joint"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-4-1",
+      "file": "models/facade-4-1.fbx",
+      "sha256": "b9364772ba05181978600a69984d650039cd4f545c5207d003c3f251818ef4b9",
+      "bytes": 414892,
+      "triangles": 5256,
+      "center": [
+        45.56248474121094,
+        8.5,
+        -48.77672576904297
+      ],
+      "dimensions": [
+        3.416248321533203,
+        7.0,
+        3.8747406005859375
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / stone",
+        "MTH / glass",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / rust",
+        "MTH / joint"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-4-2",
+      "file": "models/facade-4-2.fbx",
+      "sha256": "13c432a57918e20923731c2e763f83a74168ba7c5715ec3471324d421ee2b1df",
+      "bytes": 414716,
+      "triangles": 5256,
+      "center": [
+        45.56248474121094,
+        15.5,
+        -48.77672576904297
+      ],
+      "dimensions": [
+        3.416248321533203,
+        7.0,
+        3.8747406005859375
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / stone",
+        "MTH / glass",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / rust",
+        "MTH / joint"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-4-3",
+      "file": "models/facade-4-3.fbx",
+      "sha256": "36a0a779b492e67db22a39b5f846c125eeee6d2f4e0bf371d3bc8cc66879ccee",
+      "bytes": 410732,
+      "triangles": 5064,
+      "center": [
+        45.56248474121094,
+        20.5,
+        -48.77672576904297
+      ],
+      "dimensions": [
+        3.416248321533203,
+        3.0,
+        3.8747406005859375
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / stone",
+        "MTH / glass",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / rust",
+        "MTH / joint"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-5-0",
+      "file": "models/facade-5-0.fbx",
+      "sha256": "627481b3aacfb5c5f0c43fa7ab9ccf306437a95cb73b794b2b8600a56e3152d8",
+      "bytes": 3284316,
+      "triangles": 98040,
+      "center": [
+        1.8012847900390625,
+        2.5,
+        -50.70255661010742
+      ],
+      "dimensions": [
+        79.34317016601562,
+        5.0,
+        1.1889419555664062
+      ],
+      "source_instances": 19,
+      "materials": [
+        "MTH / stone",
+        "MTH / glass",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / rust",
+        "MTH / joint"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-5-1",
+      "file": "models/facade-5-1.fbx",
+      "sha256": "eb8dc16a94be5ba6ec0cafea9dcbcc18aafcd0ff172861c92cfeb211cd3e7a87",
+      "bytes": 3313116,
+      "triangles": 99864,
+      "center": [
+        1.8012847900390625,
+        8.5,
+        -50.70255661010742
+      ],
+      "dimensions": [
+        79.34317016601562,
+        7.0,
+        1.1889419555664062
+      ],
+      "source_instances": 19,
+      "materials": [
+        "MTH / stone",
+        "MTH / glass",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / rust",
+        "MTH / joint"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-5-2",
+      "file": "models/facade-5-2.fbx",
+      "sha256": "097e602f2ecd1225e5754ec2895e2ac98290cc40b143db044a3a698de05a8970",
+      "bytes": 3311468,
+      "triangles": 99864,
+      "center": [
+        1.8012847900390625,
+        15.5,
+        -50.70255661010742
+      ],
+      "dimensions": [
+        79.34317016601562,
+        7.0,
+        1.1889419555664062
+      ],
+      "source_instances": 19,
+      "materials": [
+        "MTH / stone",
+        "MTH / glass",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / rust",
+        "MTH / joint"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-5-3",
+      "file": "models/facade-5-3.fbx",
+      "sha256": "7f9c1973aaabee2c7dd981369b568b9c9476215bbf525219283e32ecbf15f7c1",
+      "bytes": 3223724,
+      "triangles": 96216,
+      "center": [
+        1.8012847900390625,
+        20.5,
+        -50.70255661010742
+      ],
+      "dimensions": [
+        79.34317016601562,
+        3.0,
+        1.1889419555664062
+      ],
+      "source_instances": 19,
+      "materials": [
+        "MTH / stone",
+        "MTH / glass",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / rust",
+        "MTH / joint"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-6-0",
+      "file": "models/facade-6-0.fbx",
+      "sha256": "5bf7fdd0427ac72f3ce1ff471a167583b6a9a3e0a97fd5f45fa5b970ea2fb1d7",
+      "bytes": 584540,
+      "triangles": 10320,
+      "center": [
+        -42.51588439941406,
+        2.5,
+        -49.53430938720703
+      ],
+      "dimensions": [
+        5.835060119628906,
+        5.0,
+        3.305004119873047
+      ],
+      "source_instances": 2,
+      "materials": [
+        "MTH / stone",
+        "MTH / glass",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / rust",
+        "MTH / joint"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-6-1",
+      "file": "models/facade-6-1.fbx",
+      "sha256": "38520872d909aacd2357ad7d000cc4badbc84a55a149d1a6f0efe96b997f0a14",
+      "bytes": 588428,
+      "triangles": 10512,
+      "center": [
+        -42.51588439941406,
+        8.5,
+        -49.53430938720703
+      ],
+      "dimensions": [
+        5.835060119628906,
+        7.0,
+        3.305004119873047
+      ],
+      "source_instances": 2,
+      "materials": [
+        "MTH / stone",
+        "MTH / glass",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / rust",
+        "MTH / joint"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-6-2",
+      "file": "models/facade-6-2.fbx",
+      "sha256": "2dddad26ebdfd89f19eaf03d8e3c6176a1df0143abd232e71a6e90e9b5eda760",
+      "bytes": 587036,
+      "triangles": 10512,
+      "center": [
+        -42.51588439941406,
+        15.5,
+        -49.53430938720703
+      ],
+      "dimensions": [
+        5.835060119628906,
+        7.0,
+        3.305004119873047
+      ],
+      "source_instances": 2,
+      "materials": [
+        "MTH / stone",
+        "MTH / glass",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / rust",
+        "MTH / joint"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-6-3",
+      "file": "models/facade-6-3.fbx",
+      "sha256": "fc3a8bc28931fd1c590674580ce47687c132bef984c1fac45663c606468844bd",
+      "bytes": 578588,
+      "triangles": 10128,
+      "center": [
+        -42.51588439941406,
+        20.5,
+        -49.53430938720703
+      ],
+      "dimensions": [
+        5.835060119628906,
+        3.0,
+        3.305004119873047
+      ],
+      "source_instances": 2,
+      "materials": [
+        "MTH / stone",
+        "MTH / glass",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / rust",
+        "MTH / joint"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-junctions-0",
+      "file": "models/facade-junctions-0.fbx",
+      "sha256": "ce723a95720195613d05f658579b0ac928f2d44e423f5678f3f9e0f60cc87d66",
+      "bytes": 71516,
+      "triangles": 48,
+      "center": [
+        2.1794967651367188,
+        2.5,
+        -50.56559753417969
+      ],
+      "dimensions": [
+        83.81304168701172,
+        5.0,
+        0.9365806579589844
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / stone"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-junctions-1",
+      "file": "models/facade-junctions-1.fbx",
+      "sha256": "a35842549a135a0e5c2aa51f61222ebc8b50b082c493584fb16f787de35e5330",
+      "bytes": 71564,
+      "triangles": 48,
+      "center": [
+        2.1794967651367188,
+        8.5,
+        -50.56559753417969
+      ],
+      "dimensions": [
+        83.81304168701172,
+        7.0,
+        0.9365806579589844
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / stone"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-junctions-2",
+      "file": "models/facade-junctions-2.fbx",
+      "sha256": "946b4f764c4a90ab2d052ca7390a2d600fac1aaa644217f055b7499e159084ab",
+      "bytes": 71564,
+      "triangles": 48,
+      "center": [
+        2.1794967651367188,
+        15.5,
+        -50.56559753417969
+      ],
+      "dimensions": [
+        83.81304168701172,
+        7.0,
+        0.9365806579589844
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / stone"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-junctions-3",
+      "file": "models/facade-junctions-3.fbx",
+      "sha256": "4086756df5428387ecaab91654b3e6792b1c7f1ba2071561e2c650863b78697a",
+      "bytes": 71564,
+      "triangles": 48,
+      "center": [
+        2.1794967651367188,
+        20.5,
+        -50.56559753417969
+      ],
+      "dimensions": [
+        83.81304168701172,
+        3.0,
+        0.9365806579589844
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / stone"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-trim-0",
+      "file": "models/facade-trim-0.fbx",
+      "sha256": "159bc613030ccd9eb8a1315fa6e7c2c73b57069101f41953af70c5306f18daac",
+      "bytes": 135596,
+      "triangles": 84,
+      "center": [
+        -46.064918518066406,
+        11.244999885559082,
+        -46.35823440551758
+      ],
+      "dimensions": [
+        2.4254226684570312,
+        22.26999855041504,
+        3.9383163452148438
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / light",
+        "MTH / stone"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-trim-1",
+      "file": "models/facade-trim-1.fbx",
+      "sha256": "e8f89c097958efb1757642639feb16114208dbce2148ac8856c248b7a55aa207",
+      "bytes": 135532,
+      "triangles": 84,
+      "center": [
+        -25.47689437866211,
+        11.244999885559082,
+        5.364269256591797
+      ],
+      "dimensions": [
+        43.612518310546875,
+        22.26999855041504,
+        100.17814636230469
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / light",
+        "MTH / stone"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-trim-2",
+      "file": "models/facade-trim-2.fbx",
+      "sha256": "8c39f2c9d9d8245284e0d3cc562dcb4d5b52065dd3937b9c6bf8f57823182878",
+      "bytes": 135564,
+      "triangles": 84,
+      "center": [
+        10.369829177856445,
+        11.244999885559082,
+        52.09403610229492
+      ],
+      "dimensions": [
+        29.012008666992188,
+        22.26999855041504,
+        7.19573974609375
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / light",
+        "MTH / stone"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-trim-3",
+      "file": "models/facade-trim-3.fbx",
+      "sha256": "3c0a2d0d98f26f0d4f655e52c95eb54dfe690a4d62d8dd6a9c39444f53630b2c",
+      "bytes": 135596,
+      "triangles": 84,
+      "center": [
+        35.83839416503906,
+        11.244999885559082,
+        0.9325160980224609
+      ],
+      "dimensions": [
+        22.901737213134766,
+        22.26999855041504,
+        96.11196899414062
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / light",
+        "MTH / stone"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-trim-4",
+      "file": "models/facade-trim-4.fbx",
+      "sha256": "e35c44a7fc09c80e6f744cd78a0e525ec86c65ffabe3029f127035a183c6c6fe",
+      "bytes": 135612,
+      "triangles": 84,
+      "center": [
+        45.487274169921875,
+        11.244999885559082,
+        -48.71435546875
+      ],
+      "dimensions": [
+        3.4348487854003906,
+        22.26999855041504,
+        3.8908424377441406
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / light",
+        "MTH / stone"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-trim-5",
+      "file": "models/facade-trim-5.fbx",
+      "sha256": "1cd30b1ab3c7c3ab9e4dc39c52120169820e06e5243b37f41bf88db64a064baa",
+      "bytes": 135500,
+      "triangles": 84,
+      "center": [
+        2.1794967651367188,
+        11.244999885559082,
+        -50.56559753417969
+      ],
+      "dimensions": [
+        83.8139419555664,
+        22.26999855041504,
+        1.1565818786621094
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / light",
+        "MTH / stone"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "facade-trim-6",
+      "file": "models/facade-trim-6.fbx",
+      "sha256": "37b66721e0e5e2d0259e179c3597c73a270f3948676f92f5cafa330f9dba301b",
+      "bytes": 135532,
+      "triangles": 84,
+      "center": [
+        -42.474639892578125,
+        11.244999885559082,
+        -49.443634033203125
+      ],
+      "dimensions": [
+        5.846042633056641,
+        22.26999855041504,
+        3.3228111267089844
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / light",
+        "MTH / stone"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "floor-0",
+      "file": "models/floor-0.fbx",
+      "sha256": "cf84b06015362ed8e5480c1f4414cd7ab393532ceebbe025ce907cef6def344d",
+      "bytes": 18972,
+      "triangles": 168,
+      "center": [
+        -0.008329391479492188,
+        -0.15000000596046448,
+        2.27886962890625
+      ],
+      "dimensions": [
+        93.79612731933594,
+        0.30000001192092896,
+        106.02552032470703
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / floorlight"
+      ],
+      "removed_degenerate": 2
+    },
+    {
+      "name": "floor-1",
+      "file": "models/floor-1.fbx",
+      "sha256": "5b8eec3b81f396c29be421d3448ab9cfab844ab1c438223430bdf0f8f4d2c22d",
+      "bytes": 54524,
+      "triangles": 1942,
+      "center": [
+        -0.008329391479492188,
+        4.849999904632568,
+        2.27886962890625
+      ],
+      "dimensions": [
+        93.79612731933594,
+        0.3000001907348633,
+        106.02552032470703
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / floorlight"
+      ],
+      "removed_degenerate": 4
+    },
+    {
+      "name": "floor-2",
+      "file": "models/floor-2.fbx",
+      "sha256": "50213e5488c6feb1ddc0060314a0cb588f0dd9a93fe58c5d9594547916c155a4",
+      "bytes": 54796,
+      "triangles": 1942,
+      "center": [
+        -0.008329391479492188,
+        11.850000381469727,
+        2.27886962890625
+      ],
+      "dimensions": [
+        93.79612731933594,
+        0.3000001907348633,
+        106.02552032470703
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / floorlight"
+      ],
+      "removed_degenerate": 4
+    },
+    {
+      "name": "floor-3",
+      "file": "models/floor-3.fbx",
+      "sha256": "265fd69e6b1b264d4d326a8b177536c20225b1a246f9fab7209484a8b77b95f3",
+      "bytes": 56028,
+      "triangles": 2018,
+      "center": [
+        -0.008329391479492188,
+        18.850000381469727,
+        2.27886962890625
+      ],
+      "dimensions": [
+        93.79612731933594,
+        0.2999992370605469,
+        106.02552032470703
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / floorlight"
+      ],
+      "removed_degenerate": 2
+    },
+    {
+      "name": "floor-pattern-0",
+      "file": "models/floor-pattern-0.fbx",
+      "sha256": "55cd2f91f7688cfbab7f74e85cb0c2615e1d1b2a131e5a3f441baad1df92a7b5",
+      "bytes": 160908,
+      "triangles": 4032,
+      "center": [
+        0.0970001220703125,
+        0.012000000104308128,
+        -40.49436950683594
+      ],
+      "dimensions": [
+        75.19400024414062,
+        0.017999999225139618,
+        18.01125717163086
+      ],
+      "source_instances": 12,
+      "materials": [
+        "MTH / floorlight",
+        "MTH / floorred",
+        "MTH / granite"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "floor-pattern-1",
+      "file": "models/floor-pattern-1.fbx",
+      "sha256": "69c6dc074a99a64d4b986d6f668896cbb324661a26d0824b478a3b40b44685f3",
+      "bytes": 160796,
+      "triangles": 4032,
+      "center": [
+        0.0970001220703125,
+        5.01200008392334,
+        -40.49436950683594
+      ],
+      "dimensions": [
+        75.19400024414062,
+        0.018000125885009766,
+        18.01125717163086
+      ],
+      "source_instances": 12,
+      "materials": [
+        "MTH / floorlight",
+        "MTH / floorred",
+        "MTH / granite"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "floor-pattern-2",
+      "file": "models/floor-pattern-2.fbx",
+      "sha256": "20cafc08b83c7ad592585233b63c0c9df6bdf97dd67a6ff4082ed427a6044c23",
+      "bytes": 160892,
+      "triangles": 4032,
+      "center": [
+        0.0970001220703125,
+        12.01200008392334,
+        -40.49436950683594
+      ],
+      "dimensions": [
+        75.19400024414062,
+        0.017999649047851562,
+        18.01125717163086
+      ],
+      "source_instances": 12,
+      "materials": [
+        "MTH / floorlight",
+        "MTH / floorred",
+        "MTH / granite"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "hall-ceremonial-ends",
+      "file": "models/hall-ceremonial-ends.fbx",
+      "sha256": "59f92d813a84ab9a3bc5a3f731dc7ddb9e4bb1b393a9608fd409b0fbce9f26a6",
+      "bytes": 457548,
+      "triangles": 11656,
+      "center": [
+        5.994173049926758,
+        19.899999618530273,
+        -8.884662628173828
+      ],
+      "dimensions": [
+        16.26846694946289,
+        15.799999237060547,
+        30.74300765991211
+      ],
+      "source_instances": 2,
+      "materials": [
+        "MTH / plaster",
+        "MTH / glass",
+        "MTH / light"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "hall-chandeliers",
+      "file": "models/hall-chandeliers.fbx",
+      "sha256": "692bf5d85c06c05e2d108740228fb27e0949868c7cbcd78aa036f3877d2cf87e",
+      "bytes": 102780,
+      "triangles": 3520,
+      "center": [
+        5.994004249572754,
+        24.565000534057617,
+        -9.531166076660156
+      ],
+      "dimensions": [
+        3.9396634101867676,
+        8.869998931884766,
+        24.939998626708984
+      ],
+      "source_instances": 4,
+      "materials": [
+        "MTH / brass",
+        "MTH / iron",
+        "MTH / glow"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "hall-panelling",
+      "file": "models/hall-panelling.fbx",
+      "sha256": "5fb3e3bef1553188c265657f3f2fe1a34541eca7c00311d00d3f2b498d627297",
+      "bytes": 71100,
+      "triangles": 444,
+      "center": [
+        5.9941725730896,
+        13.199999809265137,
+        -8.859954833984375
+      ],
+      "dimensions": [
+        15.968466758728027,
+        2.3999996185302734,
+        29.64358901977539
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / oak"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "hall-parquet",
+      "file": "models/hall-parquet.fbx",
+      "sha256": "df14d248b801dd101cfc32e7da28890185a2727044cc9e306d070adeef870a17",
+      "bytes": 89292,
+      "triangles": 1040,
+      "center": [
+        5.8599395751953125,
+        12.010000228881836,
+        -8.884663581848145
+      ],
+      "dimensions": [
+        15.187999725341797,
+        0.0,
+        29.69300651550293
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / oak"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "hall-piers",
+      "file": "models/hall-piers.fbx",
+      "sha256": "bc0324acd8389e8f17286d6f138acf56c48117257a736a7405a5f3a6cf514a81",
+      "bytes": 537356,
+      "triangles": 14504,
+      "center": [
+        5.9941725730896,
+        16.049999237060547,
+        -8.884662628173828
+      ],
+      "dimensions": [
+        16.256465911865234,
+        8.100000381469727,
+        31.181007385253906
+      ],
+      "source_instances": 14,
+      "materials": [
+        "MTH / light",
+        "MTH / granite",
+        "MTH / stone"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "hall-portals",
+      "file": "models/hall-portals.fbx",
+      "sha256": "b81db85f9a5cd27fcce21c8bcabc6dd73d0f804392c45203335d2cff7d6d3f0a",
+      "bytes": 103372,
+      "triangles": 872,
+      "center": [
+        5.9941725730896,
+        14.13499927520752,
+        -8.734663009643555
+      ],
+      "dimensions": [
+        3.5399999618530273,
+        3.969999313354492,
+        30.533004760742188
+      ],
+      "source_instances": 2,
+      "materials": [
+        "MTH / light"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "hall-trusses",
+      "file": "models/hall-trusses.fbx",
+      "sha256": "de6747330604aadfc4db48f7f0a150a600716bbfaa45ac599665313e21be2229",
+      "bytes": 393980,
+      "triangles": 11116,
+      "center": [
+        5.9941725730896,
+        21.435001373291016,
+        -8.884663581848145
+      ],
+      "dimensions": [
+        15.699999809265137,
+        18.57000160217285,
+        30.94300651550293
+      ],
+      "source_instances": 7,
+      "materials": [
+        "MTH / oak",
+        "MTH / light"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "hall-windows",
+      "file": "models/hall-windows.fbx",
+      "sha256": "948c5968d5af94e6b94f03874f41eedb091321612ede7011b04d921260bb2a93",
+      "bytes": 1882524,
+      "triangles": 68256,
+      "center": [
+        5.9941725730896,
+        19.899999618530273,
+        -8.884662628173828
+      ],
+      "dimensions": [
+        16.868467330932617,
+        15.799999237060547,
+        30.43737030029297
+      ],
+      "source_instances": 12,
+      "materials": [
+        "MTH / stone",
+        "MTH / glass",
+        "MTH / light",
+        "MTH / granite",
+        "MTH / rust",
+        "MTH / joint"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "interior-0",
+      "file": "models/interior-0.fbx",
+      "sha256": "e755d29a22989f684405032f9846e9df5f461e06909ad1387bea30d871b45f6a",
+      "bytes": 113564,
+      "triangles": 1288,
+      "center": [
+        0.1465587615966797,
+        2.3499999046325684,
+        -1.6215839385986328
+      ],
+      "dimensions": [
+        80.65977478027344,
+        4.699999809265137,
+        98.22688293457031
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / plaster"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "interior-1",
+      "file": "models/interior-1.fbx",
+      "sha256": "9d545776801fc667194250b829ae623b000fc21b11c80c1c8fafb59a07cf9aed",
+      "bytes": 113628,
+      "triangles": 1288,
+      "center": [
+        0.1465587615966797,
+        8.350000381469727,
+        -1.6215839385986328
+      ],
+      "dimensions": [
+        80.65977478027344,
+        6.699999809265137,
+        98.22688293457031
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / plaster"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "interior-2",
+      "file": "models/interior-2.fbx",
+      "sha256": "ccd4b547e02c6de83f0e66033b46b3ae3eba96a64fd4291994bccb41f8197e52",
+      "bytes": 111164,
+      "triangles": 1144,
+      "center": [
+        0.1465587615966797,
+        15.350000381469727,
+        -1.6215839385986328
+      ],
+      "dimensions": [
+        80.65977478027344,
+        6.700000762939453,
+        98.22688293457031
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / plaster"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "interior-3",
+      "file": "models/interior-3.fbx",
+      "sha256": "b12e3cb0619ecc8142967e97bca6c11cef121b895776b15055ef6afe6acb95d2",
+      "bytes": 110492,
+      "triangles": 1144,
+      "center": [
+        0.1465587615966797,
+        20.5,
+        -1.6215839385986328
+      ],
+      "dimensions": [
+        80.65977478027344,
+        3.0,
+        98.22688293457031
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / plaster"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "lamps-0",
+      "file": "models/lamps-0.fbx",
+      "sha256": "a38af4b838f887097aab254afdd7b188e22e718276485116e3a0268235d059e0",
+      "bytes": 40492,
+      "triangles": 1160,
+      "center": [
+        1.0,
+        3.135000228881836,
+        -33.93000030517578
+      ],
+      "dimensions": [
+        68.5999984741211,
+        1.4700000286102295,
+        0.5196151733398438
+      ],
+      "source_instances": 5,
+      "materials": [
+        "MTH / iron",
+        "MTH / glow"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "lamps-1",
+      "file": "models/lamps-1.fbx",
+      "sha256": "dcc6d853f8d33a788104698e5a8fe9fb825dc07cd28537d5ab9b587ca34435d4",
+      "bytes": 39852,
+      "triangles": 1160,
+      "center": [
+        1.0,
+        8.135000228881836,
+        -33.93000030517578
+      ],
+      "dimensions": [
+        68.5999984741211,
+        1.4699997901916504,
+        0.5196151733398438
+      ],
+      "source_instances": 5,
+      "materials": [
+        "MTH / iron",
+        "MTH / glow"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "lamps-2",
+      "file": "models/lamps-2.fbx",
+      "sha256": "5b69eec63e01835fdc720e0bc3be1282774a805eeeee00bc2e0535602cf6df79",
+      "bytes": 40444,
+      "triangles": 1160,
+      "center": [
+        1.0,
+        15.135000228881836,
+        -33.93000030517578
+      ],
+      "dimensions": [
+        68.5999984741211,
+        1.4700002670288086,
+        0.5196151733398438
+      ],
+      "source_instances": 5,
+      "materials": [
+        "MTH / iron",
+        "MTH / glow"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "roof-chimneys",
+      "file": "models/roof-chimneys.fbx",
+      "sha256": "5e8bd82576cc31f3ff091b1c325b37bda0bb4815450c0980e86095330300d5e6",
+      "bytes": 257068,
+      "triangles": 2940,
+      "center": [
+        0.1744842529296875,
+        29.649999618530273,
+        0.5476360321044922
+      ],
+      "dimensions": [
+        82.65400695800781,
+        3.299999237060547,
+        92.1861572265625
+      ],
+      "source_instances": 15,
+      "materials": [
+        "MTH / stone",
+        "MTH / light",
+        "MTH / rust"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "roof-dormers",
+      "file": "models/roof-dormers.fbx",
+      "sha256": "f16a3467b1517661634b0a51f5cfad6ca4c53fff918e11ffa8f29646d0bf5fcb",
+      "bytes": 947052,
+      "triangles": 22144,
+      "center": [
+        -0.029043197631835938,
+        25.625,
+        1.6515674591064453
+      ],
+      "dimensions": [
+        90.13810729980469,
+        3.25,
+        101.35545349121094
+      ],
+      "source_instances": 32,
+      "materials": [
+        "MTH / stone",
+        "MTH / glass",
+        "MTH / light",
+        "MTH / slate"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "roof-pinnacles",
+      "file": "models/roof-pinnacles.fbx",
+      "sha256": "268b5439b7bc489ac56d6236db26dbec33944c1570c3c0a804fa2b6df600ee05",
+      "bytes": 460172,
+      "triangles": 13254,
+      "center": [
+        0.0177154541015625,
+        23.174999237060547,
+        1.8868217468261719
+      ],
+      "dimensions": [
+        92.70526885986328,
+        2.5500011444091797,
+        105.75082397460938
+      ],
+      "source_instances": 47,
+      "materials": [
+        "MTH / stone",
+        "MTH / light"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "roof-ridges",
+      "file": "models/roof-ridges.fbx",
+      "sha256": "89edc573bf21986a4a3926514730ed3d8b6594e0128c22c219d9db5655d667bb",
+      "bytes": 21612,
+      "triangles": 196,
+      "center": [
+        0.3414192199707031,
+        28.549999237060547,
+        1.2311325073242188
+      ],
+      "dimensions": [
+        81.51585388183594,
+        0.18000030517578125,
+        93.27334594726562
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / lead"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "roof-surfaces",
+      "file": "models/roof-surfaces.fbx",
+      "sha256": "d68212455a5cecbad7760b6068f5d0d47dbf85b99057e4931d282fa24088f757",
+      "bytes": 169868,
+      "triangles": 540,
+      "center": [
+        -0.008329391479492188,
+        26.920000076293945,
+        2.27886962890625
+      ],
+      "dimensions": [
+        93.79612731933594,
+        10.15999984741211,
+        106.02552032470703
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / slate",
+        "MTH / leadroof",
+        "MTH / oak",
+        "MTH / stone"
+      ],
+      "removed_degenerate": 72
+    },
+    {
+      "name": "stair-0-0",
+      "file": "models/stair-0-0.fbx",
+      "sha256": "0c5d475dfa0c1d391ef0aef961c645f53d7adacb3c2bb7343ddc1e21ac8a116e",
+      "bytes": 1734716,
+      "triangles": 46224,
+      "center": [
+        -20.652454376220703,
+        2.8286733627319336,
+        -28.69711685180664
+      ],
+      "dimensions": [
+        8.679483413696289,
+        6.517346382141113,
+        9.043807983398438
+      ],
+      "source_instances": 111,
+      "materials": [
+        "MTH / light"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "stair-0-1",
+      "file": "models/stair-0-1.fbx",
+      "sha256": "49516143ad0f39228b8eb80d64265f9ac889c9b60098de9832d2c1f5fec0944d",
+      "bytes": 1924396,
+      "triangles": 51700,
+      "center": [
+        -20.652454376220703,
+        8.827509880065918,
+        -28.69711685180664
+      ],
+      "dimensions": [
+        8.679483413696289,
+        8.515018463134766,
+        9.043807983398438
+      ],
+      "source_instances": 123,
+      "materials": [
+        "MTH / light"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "stair-0-2",
+      "file": "models/stair-0-2.fbx",
+      "sha256": "12f800680aa71560d29f83dfb1c2e8ee69cbdf9111e22c27c496fef918524f69",
+      "bytes": 1922124,
+      "triangles": 51700,
+      "center": [
+        -20.652454376220703,
+        15.827508926391602,
+        -28.69711685180664
+      ],
+      "dimensions": [
+        8.679483413696289,
+        8.515018463134766,
+        9.043807983398438
+      ],
+      "source_instances": 123,
+      "materials": [
+        "MTH / light"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "stair-0-3",
+      "file": "models/stair-0-3.fbx",
+      "sha256": "075024966cc77491febe0d6941a85ed1406cdeb5debd80d064adff779060033d",
+      "bytes": 594908,
+      "triangles": 15054,
+      "center": [
+        -20.652454376220703,
+        19.399999618530273,
+        -28.69711685180664
+      ],
+      "dimensions": [
+        8.679483413696289,
+        1.2999992370605469,
+        9.043807983398438
+      ],
+      "source_instances": 43,
+      "materials": [
+        "MTH / light"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "stair-1-0",
+      "file": "models/stair-1-0.fbx",
+      "sha256": "4043ec99c70c7a76b07365f7fae308c72cc6289d257d5bae476ad6846c9d7687",
+      "bytes": 1733948,
+      "triangles": 46224,
+      "center": [
+        25.348037719726562,
+        2.8286733627319336,
+        -28.69711685180664
+      ],
+      "dimensions": [
+        8.679481506347656,
+        6.517346382141113,
+        9.043807983398438
+      ],
+      "source_instances": 111,
+      "materials": [
+        "MTH / light"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "stair-1-1",
+      "file": "models/stair-1-1.fbx",
+      "sha256": "c9139739b3cce1248d7f527acb30e55f0cf6cb91a547b2e300b9c275c65fc989",
+      "bytes": 1921500,
+      "triangles": 51698,
+      "center": [
+        25.348037719726562,
+        8.827509880065918,
+        -28.69711685180664
+      ],
+      "dimensions": [
+        8.679481506347656,
+        8.515018463134766,
+        9.043807983398438
+      ],
+      "source_instances": 123,
+      "materials": [
+        "MTH / light"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "stair-1-2",
+      "file": "models/stair-1-2.fbx",
+      "sha256": "a829eb00c71fbac479911455c49c251918b45a7bc15857fd8c8d57721af05c2f",
+      "bytes": 1919180,
+      "triangles": 51698,
+      "center": [
+        25.348037719726562,
+        15.827508926391602,
+        -28.69711685180664
+      ],
+      "dimensions": [
+        8.679481506347656,
+        8.515018463134766,
+        9.043807983398438
+      ],
+      "source_instances": 123,
+      "materials": [
+        "MTH / light"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "stair-1-3",
+      "file": "models/stair-1-3.fbx",
+      "sha256": "782bacedded11cef382ee277e41fda37fe0863cf3dd64fdf16a01a27110647c5",
+      "bytes": 585100,
+      "triangles": 15054,
+      "center": [
+        25.348037719726562,
+        19.399999618530273,
+        -28.69711685180664
+      ],
+      "dimensions": [
+        8.679481506347656,
+        1.2999992370605469,
+        9.043807983398438
+      ],
+      "source_instances": 43,
+      "materials": [
+        "MTH / light"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "stair-2-0",
+      "file": "models/stair-2-0.fbx",
+      "sha256": "fbba217ed4a96b66b0dc73ccf179db0c8ee1f57532599e6261c27f034cf4c318",
+      "bytes": 1753644,
+      "triangles": 46384,
+      "center": [
+        7.3966264724731445,
+        2.8286733627319336,
+        36.732940673828125
+      ],
+      "dimensions": [
+        8.679483413696289,
+        6.517346382141113,
+        9.043804168701172
+      ],
+      "source_instances": 111,
+      "materials": [
+        "MTH / light"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "stair-2-1",
+      "file": "models/stair-2-1.fbx",
+      "sha256": "d9dabd5595e97ed53c6ea0c862d7fdb2f4b551a55f741d5c58439ab59e2bfd09",
+      "bytes": 1943612,
+      "triangles": 51892,
+      "center": [
+        7.3966264724731445,
+        8.827509880065918,
+        36.732940673828125
+      ],
+      "dimensions": [
+        8.679483413696289,
+        8.515018463134766,
+        9.043804168701172
+      ],
+      "source_instances": 123,
+      "materials": [
+        "MTH / light"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "stair-2-2",
+      "file": "models/stair-2-2.fbx",
+      "sha256": "59f4e4d13d40135756b62a2869d7a0a70b000ad356ab74038ace44f6878b930e",
+      "bytes": 1941868,
+      "triangles": 51892,
+      "center": [
+        7.3966264724731445,
+        15.827508926391602,
+        36.732940673828125
+      ],
+      "dimensions": [
+        8.679483413696289,
+        8.515018463134766,
+        9.043804168701172
+      ],
+      "source_instances": 123,
+      "materials": [
+        "MTH / light"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "stair-2-3",
+      "file": "models/stair-2-3.fbx",
+      "sha256": "7ff2dec82a518ba4b6dd8d3d076fe714dd8469f3e5b01f6125db5c84faecd211",
+      "bytes": 601852,
+      "triangles": 15056,
+      "center": [
+        7.3966264724731445,
+        19.399999618530273,
+        36.732940673828125
+      ],
+      "dimensions": [
+        8.679483413696289,
+        1.2999992370605469,
+        9.043804168701172
+      ],
+      "source_instances": 43,
+      "materials": [
+        "MTH / light"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "stair-surround-0-0",
+      "file": "models/stair-surround-0-0.fbx",
+      "sha256": "c25c62aace80767b6116c83d86b321a0a90382d6ad80b6a87d7d6c165a609394",
+      "bytes": 490316,
+      "triangles": 11008,
+      "center": [
+        -20.65245246887207,
+        2.2950000762939453,
+        -28.519018173217773
+      ],
+      "dimensions": [
+        10.560001373291016,
+        4.590000152587891,
+        10.560001373291016
+      ],
+      "source_instances": 4,
+      "materials": [
+        "MTH / light",
+        "MTH / granite",
+        "MTH / stone"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "stair-surround-0-1",
+      "file": "models/stair-surround-0-1.fbx",
+      "sha256": "823403b30c911966d9e7837bd08e628bdfc2c70bbb24ba05102b20cbf624a1d6",
+      "bytes": 492780,
+      "triangles": 11008,
+      "center": [
+        -20.65245246887207,
+        8.213000297546387,
+        -28.519018173217773
+      ],
+      "dimensions": [
+        10.560001373291016,
+        6.426000595092773,
+        10.560001373291016
+      ],
+      "source_instances": 4,
+      "materials": [
+        "MTH / light",
+        "MTH / granite",
+        "MTH / stone"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "stair-surround-0-2",
+      "file": "models/stair-surround-0-2.fbx",
+      "sha256": "deb1d5811426560155254b45074995c015f4b4ff582ea6c369d19af6d14c6a26",
+      "bytes": 491708,
+      "triangles": 11008,
+      "center": [
+        -20.65245246887207,
+        15.213000297546387,
+        -28.519018173217773
+      ],
+      "dimensions": [
+        10.560001373291016,
+        6.426000595092773,
+        10.560001373291016
+      ],
+      "source_instances": 4,
+      "materials": [
+        "MTH / light",
+        "MTH / granite",
+        "MTH / stone"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "stair-surround-1-0",
+      "file": "models/stair-surround-1-0.fbx",
+      "sha256": "a7d55bdc288f7b5e15bf67b41ab05fc5256d0707a3932586ae69a7b6bf037be2",
+      "bytes": 488252,
+      "triangles": 11008,
+      "center": [
+        25.348037719726562,
+        2.2950000762939453,
+        -28.519018173217773
+      ],
+      "dimensions": [
+        10.560001373291016,
+        4.590000152587891,
+        10.560001373291016
+      ],
+      "source_instances": 4,
+      "materials": [
+        "MTH / light",
+        "MTH / granite",
+        "MTH / stone"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "stair-surround-1-1",
+      "file": "models/stair-surround-1-1.fbx",
+      "sha256": "0fe9f325b8c48b6e4ab51220b60fa7a4be6d79da106df266968f81b0bc8e265c",
+      "bytes": 490780,
+      "triangles": 11008,
+      "center": [
+        25.348037719726562,
+        8.213000297546387,
+        -28.519018173217773
+      ],
+      "dimensions": [
+        10.560001373291016,
+        6.426000595092773,
+        10.560001373291016
+      ],
+      "source_instances": 4,
+      "materials": [
+        "MTH / light",
+        "MTH / granite",
+        "MTH / stone"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "stair-surround-1-2",
+      "file": "models/stair-surround-1-2.fbx",
+      "sha256": "cd3788fea48207e5f88894b4b224548584ededcce9c2e0d54c0ed5b7c462585c",
+      "bytes": 489452,
+      "triangles": 11008,
+      "center": [
+        25.348037719726562,
+        15.213000297546387,
+        -28.519018173217773
+      ],
+      "dimensions": [
+        10.560001373291016,
+        6.426000595092773,
+        10.560001373291016
+      ],
+      "source_instances": 4,
+      "materials": [
+        "MTH / light",
+        "MTH / granite",
+        "MTH / stone"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "stair-surround-2-0",
+      "file": "models/stair-surround-2-0.fbx",
+      "sha256": "2c722515423ebcde8eba731fc8420067f094697f346633130ad2de8ee9c32d4d",
+      "bytes": 497244,
+      "triangles": 11008,
+      "center": [
+        7.3966264724731445,
+        2.2950000762939453,
+        36.554847717285156
+      ],
+      "dimensions": [
+        10.559999465942383,
+        4.590000152587891,
+        10.559999465942383
+      ],
+      "source_instances": 4,
+      "materials": [
+        "MTH / light",
+        "MTH / granite",
+        "MTH / stone"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "stair-surround-2-1",
+      "file": "models/stair-surround-2-1.fbx",
+      "sha256": "43c866a1c0b80d7c12efa230ee08038df24e8745f84285787d7ffd5c66f87400",
+      "bytes": 497932,
+      "triangles": 11008,
+      "center": [
+        7.3966264724731445,
+        8.213000297546387,
+        36.554847717285156
+      ],
+      "dimensions": [
+        10.559999465942383,
+        6.426000595092773,
+        10.559999465942383
+      ],
+      "source_instances": 4,
+      "materials": [
+        "MTH / light",
+        "MTH / granite",
+        "MTH / stone"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "stair-surround-2-2",
+      "file": "models/stair-surround-2-2.fbx",
+      "sha256": "4b8ff02151c34c0b356b5838c6ea50a107cc012560b1ff738e51d85e5c647c4d",
+      "bytes": 497212,
+      "triangles": 11008,
+      "center": [
+        7.3966264724731445,
+        15.213000297546387,
+        36.554847717285156
+      ],
+      "dimensions": [
+        10.559999465942383,
+        6.426000595092773,
+        10.559999465942383
+      ],
+      "source_instances": 4,
+      "materials": [
+        "MTH / light",
+        "MTH / granite",
+        "MTH / stone"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "tower-belfry",
+      "file": "models/tower-belfry.fbx",
+      "sha256": "e14cd5ed9dcef707ee63ed283b717c9d9087ece384d2ff69bafce936b5fa311a",
+      "bytes": 358940,
+      "triangles": 10368,
+      "center": [
+        -0.008330583572387695,
+        57.095001220703125,
+        -50.22601318359375
+      ],
+      "dimensions": [
+        9.780000686645508,
+        6.189998626708984,
+        9.780006408691406
+      ],
+      "source_instances": 12,
+      "materials": [
+        "MTH / light",
+        "MTH / iron",
+        "MTH / oak"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "tower-buttresses",
+      "file": "models/tower-buttresses.fbx",
+      "sha256": "5aa91db696fd49999d15167d1e2488e07ca616fb58f7c30dbd051ca959d9ac90",
+      "bytes": 80556,
+      "triangles": 48,
+      "center": [
+        -0.008330345153808594,
+        31.0,
+        -50.22601318359375
+      ],
+      "dimensions": [
+        9.75,
+        54.0,
+        9.75
+      ],
+      "source_instances": 4,
+      "materials": [
+        "MTH / light"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "tower-clocks",
+      "file": "models/tower-clocks.fbx",
+      "sha256": "8bfeefb3b27916bc1d8e233ca432d8548e80bf1618ad6d76382d115e0934c933",
+      "bytes": 482908,
+      "triangles": 15040,
+      "center": [
+        -0.008330583572387695,
+        48.0,
+        -50.22601318359375
+      ],
+      "dimensions": [
+        10.75526237487793,
+        5.660003662109375,
+        10.755256652832031
+      ],
+      "source_instances": 52,
+      "materials": [
+        "MTH / light",
+        "MTH / brass",
+        "MTH / floorlight",
+        "MTH / iron"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "tower-floor",
+      "file": "models/tower-floor.fbx",
+      "sha256": "2f3cb071d0be830fd366318414e391433876e2924242edc7d0f84848dc7b6737",
+      "bytes": 82460,
+      "triangles": 12,
+      "center": [
+        -0.008330345153808594,
+        -0.15000000596046448,
+        -50.22601318359375
+      ],
+      "dimensions": [
+        9.5,
+        0.30000001192092896,
+        10.0
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / plaster"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "tower-lancet-shaft",
+      "file": "models/tower-lancet-shaft.fbx",
+      "sha256": "04a7d125c71b6f9c225e74af743528eb9503e3dc1c8e87367a32d14baac43773",
+      "bytes": 732300,
+      "triangles": 25784,
+      "center": [
+        -0.008330583572387695,
+        20.0,
+        -50.22601318359375
+      ],
+      "dimensions": [
+        10.281244277954102,
+        40.0,
+        10.281242370605469
+      ],
+      "source_instances": 4,
+      "materials": [
+        "MTH / glass",
+        "MTH / light",
+        "MTH / stone"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "tower-pinnacles",
+      "file": "models/tower-pinnacles.fbx",
+      "sha256": "18d43f16a669dbacc64cffa912aa1c0eebe109ed9bd222c0a451d2c16bf63543",
+      "bytes": 157516,
+      "triangles": 1128,
+      "center": [
+        -0.008330583572387695,
+        60.88999938964844,
+        -50.22601318359375
+      ],
+      "dimensions": [
+        10.879999160766602,
+        5.779998779296875,
+        10.8800048828125
+      ],
+      "source_instances": 4,
+      "materials": [
+        "MTH / stone",
+        "MTH / light"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "tower-portal",
+      "file": "models/tower-portal.fbx",
+      "sha256": "36e1b75174eb335695e0aac430f69b0afce7a90f3617021b848c405cbc8d56ea",
+      "bytes": 269564,
+      "triangles": 3268,
+      "center": [
+        -0.008330583572387695,
+        3.379999876022339,
+        -55.2760124206543
+      ],
+      "dimensions": [
+        6.561999797821045,
+        6.759999752044678,
+        0.9619979858398438
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / light",
+        "MTH / granite",
+        "MTH / stone"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "tower-spire",
+      "file": "models/tower-spire.fbx",
+      "sha256": "851b286755daab11d8fef80ada96a20a0bd06036c1ca3c19d9e0fce2c24a05b2",
+      "bytes": 88652,
+      "triangles": 588,
+      "center": [
+        -0.008330583572387695,
+        73.5,
+        -50.22601318359375
+      ],
+      "dimensions": [
+        9.42357063293457,
+        23.0,
+        9.423568725585938
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / stone",
+        "MTH / brass",
+        "MTH / lead"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "tower-spire-dormers",
+      "file": "models/tower-spire-dormers.fbx",
+      "sha256": "447d7f5c94a8256ca179875db123e4cc34a56be0290c4411e18148dd252a733b",
+      "bytes": 340252,
+      "triangles": 5536,
+      "center": [
+        -0.008330345153808594,
+        65.89375305175781,
+        -50.22601318359375
+      ],
+      "dimensions": [
+        8.838736534118652,
+        1.7874984741210938,
+        8.838737487792969
+      ],
+      "source_instances": 8,
+      "materials": [
+        "MTH / stone",
+        "MTH / glass",
+        "MTH / light",
+        "MTH / slate"
+      ],
+      "removed_degenerate": 0
+    },
+    {
+      "name": "tower-stone",
+      "file": "models/tower-stone.fbx",
+      "sha256": "2bb067371eae860cdb60f18417859d4aff3b2377f0ce47f01b15750a66192035",
+      "bytes": 140012,
+      "triangles": 336,
+      "center": [
+        -0.008330583572387695,
+        34.79999923706055,
+        -50.22601318359375
+      ],
+      "dimensions": [
+        11.149999618530273,
+        54.720001220703125,
+        11.150001525878906
+      ],
+      "source_instances": 1,
+      "materials": [
+        "MTH / light",
+        "MTH / stone"
+      ],
+      "removed_degenerate": 0
+    }
+  ],
+  "triangles": 3098404,
+  "bytes": 114366664,
+  "generation_inputs": {
+    "scenes/manchester-town-hall-phase2/generate_phase2.py": "ee0f01a4b31a3b4980ed6847e16b1a30dbf4b09781dd2074ef9908a990858fee",
+    "scenes/manchester-town-hall-phase2/component_library.py": "beac170a81dec97b8194d4ea2ff0b2d81586d63380a00b10e577a35d6231845c",
+    "scenes/manchester-town-hall/layout.json": "d9a203cad6ccb520e20d78878eba30e652ea6499589dcec39896a5f428b23915",
+    "scenes/manchester-town-hall/geometry.json": "879dd49438a80b0feb9f1780eb6492cd8cc53ce574d0242d918f56d29e2752f4"
+  }
+}

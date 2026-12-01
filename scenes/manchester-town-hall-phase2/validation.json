@@ -1,0 +1,207 @@
+{
+  "status": "PASS",
+  "offline_only": true,
+  "checks": {
+    "version_139": {
+      "status": "PASS",
+      "detail": null
+    },
+    "unique_ids": {
+      "status": "PASS",
+      "detail": 6214
+    },
+    "valid_uuid_ids": {
+      "status": "PASS",
+      "detail": null
+    },
+    "finite_positive_placements": {
+      "status": "PASS",
+      "detail": null
+    },
+    "parent_closure": {
+      "status": "PASS",
+      "detail": null
+    },
+    "all_static": {
+      "status": "PASS",
+      "detail": null
+    },
+    "four_floor_elevations": {
+      "status": "PASS",
+      "detail": null
+    },
+    "historic_footprint_and_three_courts_preserved": {
+      "status": "PASS",
+      "detail": null
+    },
+    "97_rooms_and_hall_volume_preserved": {
+      "status": "PASS",
+      "detail": null
+    },
+    "historic_stair_centres_preserved": {
+      "status": "PASS",
+      "detail": null
+    },
+    "aligned_circular_openings": {
+      "status": "PASS",
+      "detail": null
+    },
+    "hall_attic_void": {
+      "status": "PASS",
+      "detail": null
+    },
+    "all_courts_open_in_floor_data": {
+      "status": "PASS",
+      "detail": null
+    },
+    "roof_patches_planar": {
+      "status": "PASS",
+      "detail": null
+    },
+    "nine_curved_floor_connections": {
+      "status": "PASS",
+      "detail": null
+    },
+    "actual_geometry_stair_headroom": {
+      "status": "PASS",
+      "detail": {
+        "samples": 3078,
+        "failures": []
+      }
+    },
+    "actual_geometry_courts_open_to_sky": {
+      "status": "PASS",
+      "detail": [
+        {
+          "court": "Princess court",
+          "open_to_sky": true,
+          "obstruction_height": null
+        },
+        {
+          "court": "Lloyd court",
+          "open_to_sky": true,
+          "obstruction_height": null
+        },
+        {
+          "court": "Cooper court",
+          "open_to_sky": true,
+          "obstruction_height": null
+        }
+      ]
+    },
+    "actual_geometry_hall_upper_volume_clear": {
+      "status": "PASS",
+      "detail": null
+    },
+    "curved_treads_proportions_support_and_datums": {
+      "status": "PASS",
+      "detail": []
+    },
+    "all_rooms_arrivals_and_stairs_connected": {
+      "status": "PASS",
+      "detail": [
+        {
+          "level": 0,
+          "reachable_cells": 22389,
+          "unreachable": []
+        },
+        {
+          "level": 1,
+          "reachable_cells": 19902,
+          "unreachable": []
+        },
+        {
+          "level": 2,
+          "reachable_cells": 19776,
+          "unreachable": []
+        },
+        {
+          "level": 3,
+          "reachable_cells": 18271,
+          "unreachable": []
+        }
+      ]
+    },
+    "all_models_bundled_and_hashed": {
+      "status": "PASS",
+      "detail": []
+    },
+    "model_urls_resolve_to_bundled_files": {
+      "status": "PASS",
+      "detail": []
+    },
+    "small_reusable_mirrored_library": {
+      "status": "PASS",
+      "detail": {
+        "definitions": 22,
+        "mirrored": 20,
+        "instances": 1977
+      }
+    },
+    "tower_85_metres": {
+      "status": "PASS",
+      "detail": 85.0
+    },
+    "placement_bounds_and_origin": {
+      "status": "PASS",
+      "detail": {
+        "min": [
+          -47.363101959228516,
+          -0.42999982833862305,
+          -55.8010139465332
+        ],
+        "max": [
+          47.40580940246582,
+          85.0,
+          55.8097038269043
+        ]
+      }
+    },
+    "outputs_match_generator_and_layout_inputs": {
+      "status": "PASS",
+      "detail": null
+    },
+    "rendering_and_entity_budgets": {
+      "status": "PASS",
+      "detail": {
+        "entities": 6214,
+        "models": 114,
+        "triangles": 3098404,
+        "fbx_bytes": 114366664,
+        "limits": {
+          "entities": 8500,
+          "models": 160,
+          "triangles": 3200000
+        }
+      }
+    },
+    "phase1_and_all_existing_sources_unchanged": {
+      "status": "PASS",
+      "detail": {
+        "files": 428,
+        "changed": []
+      }
+    },
+    "six_required_previews_present": {
+      "status": "PASS",
+      "detail": [
+        "frontage",
+        "entrance",
+        "staircase",
+        "hall",
+        "aerial",
+        "exterior"
+      ]
+    },
+    "editable_blender_and_library_saved": {
+      "status": "PASS",
+      "detail": null
+    }
+  },
+  "failures": [],
+  "viewer_tests": [
+    "Local FBX and embedded tile textures must load on the importing client; no assets hosted.",
+    "Avatar step-up on curved tread proxies, inside/outside walking lines, landings and rail collisions.",
+    "Actual client material appearance, lighting, transparency, culling, FPS and physics load."
+  ]
+}
