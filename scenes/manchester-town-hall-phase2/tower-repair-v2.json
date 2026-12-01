@@ -1,0 +1,44 @@
+{
+  "models": [
+    {
+      "file": "tower-lancet-shaft-stone-v2.glb",
+      "dimensions": [
+        10.281244277954102,
+        10.281242370605469,
+        40.0
+      ],
+      "vertices": 12574,
+      "triangles": 25784,
+      "sha256": "503c9f31d1759e60db575c41cbd4978cbe45904274500f9badf1430dd15efcb0",
+      "bytes": 1735772,
+      "positionGeometryUnchanged": true
+    },
+    {
+      "file": "tower-belfry-solid-v2.glb",
+      "dimensions": [
+        9.780000686645508,
+        9.780006408691406,
+        6.189998626708984
+      ],
+      "vertices": 5664,
+      "triangles": 10368,
+      "sha256": "8da4400c55a87743deaf5a6fae98017ae2b04707af3d104e23321e6e3e137737",
+      "bytes": 817864,
+      "positionGeometryUnchanged": true
+    },
+    {
+      "file": "tower-belfry-infill-v2.glb",
+      "dimensions": [
+        9.300000190734863,
+        9.300000190734863,
+        9.640000343322754
+      ],
+      "vertices": 3496,
+      "triangles": 1392,
+      "sha256": "ac996b237ffd9631f9faf87a50c648ff56d9a9b0b5de4cc6807483a5c081fe0a",
+      "bytes": 173048,
+      "positionGeometryUnchanged": true
+    }
+  ],
+  "clockFacesUnchanged": true
+}

@@ -16,3 +16,12 @@ This asset pack alone is not a complete placement export. Domain coordinates,
 entity IDs, server snapshots and user deployment metadata are not published here.
 The generator and layout files are authoring references; some references point
 to the original workshop structure described in BUILD.md.
+
+Tower repair v2 adds opaque, double-sided GLB variants for the lower lancet shaft
+and the belfry frames. Their vertex positions and dimensions match the original
+FBXs; normals and explicit PBR materials are used to avoid the inconsistent lower
+tower appearance. Existing clocks and clock-stage stone are unchanged.
+`tower-belfry-infill-v2.glb` adds the previously absent stone between the belfry
+windows, with real arched openings. Its local centre is at authoring elevation
+57 metres (tower centre in plan), dimensions 9.3 × 9.64 × 9.3 metres in Y-up.
+`tower-repair-v2.json` records the asset hashes and geometry checks.
