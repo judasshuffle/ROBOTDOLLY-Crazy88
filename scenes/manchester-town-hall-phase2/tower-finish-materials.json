@@ -1,0 +1,47 @@
+{
+  "materialVersion": 1,
+  "materials": [
+    {
+      "name": "Town Hall tower stone",
+      "model": "hifi_pbr",
+      "albedo": [
+        0.52,
+        0.4,
+        0.27
+      ],
+      "albedoMap": "https://raw.githubusercontent.com/judasshuffle/ROBOTDOLLY-Crazy88/9409e3e3398c0f937ab11b27eeb447380313b6af/scenes/manchester-town-hall-phase2/textures/stone.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "opacity": 1,
+      "cullFaceMode": "CULL_NONE"
+    },
+    {
+      "name": "Town Hall tower light",
+      "model": "hifi_pbr",
+      "albedo": [
+        0.78,
+        0.68,
+        0.5
+      ],
+      "albedoMap": "https://raw.githubusercontent.com/judasshuffle/ROBOTDOLLY-Crazy88/9409e3e3398c0f937ab11b27eeb447380313b6af/scenes/manchester-town-hall-phase2/textures/light.png",
+      "metallic": 0,
+      "roughness": 0.88,
+      "opacity": 1,
+      "cullFaceMode": "CULL_NONE"
+    },
+    {
+      "name": "Town Hall tower stained glass",
+      "model": "hifi_pbr",
+      "albedo": [
+        0.22,
+        0.36,
+        0.33
+      ],
+      "albedoMap": "https://raw.githubusercontent.com/judasshuffle/ROBOTDOLLY-Crazy88/9409e3e3398c0f937ab11b27eeb447380313b6af/scenes/manchester-town-hall-phase2/textures/glass.png",
+      "metallic": 0,
+      "roughness": 0.55,
+      "opacity": 1,
+      "cullFaceMode": "CULL_NONE"
+    }
+  ]
+}

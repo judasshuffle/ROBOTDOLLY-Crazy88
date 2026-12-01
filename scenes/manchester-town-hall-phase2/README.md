@@ -25,3 +25,10 @@ tower appearance. Existing clocks and clock-stage stone are unchanged.
 windows, with real arched openings. Its local centre is at authoring elevation
 57 metres (tower centre in plan), dimensions 9.3 × 9.64 × 9.3 metres in Y-up.
 `tower-repair-v2.json` records the asset hashes and geometry checks.
+
+The live lower shaft also uses the explicit stone, trim and stained-glass
+materials in `tower-finish-materials.json`. Apply each to its corresponding
+`MTH / stone`, `MTH / light` or `MTH / glass` slot with higher material priority.
+These use ordinary non-metallic stone and glass and direct GitHub texture links;
+the original FBX interpretation incorrectly gives these surfaces metallic values.
+The existing clock-stage and clock-face materials are intentionally retained.
